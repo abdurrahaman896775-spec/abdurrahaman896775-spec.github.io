@@ -1,284 +1,364 @@
 {
-  "updated_at": "2026-12-21T21:15:58.768155+00:00",
+  "updated_at": "2026-12-22T19:38:09.458501+00:00",
   "items": [
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "bn",
-      "title": "IND vs SL T20: লড়াই এবার কুড়ির ফর্ম্য়াটে, ভারত-শ্রীলঙ্কা প্রথম টি-টোয়েন্টি কবে, কখন, - ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVNrT0VTdWpOcjdaMjQ1TWUwb19Fekt2VUJTWE1GcXFtakRRQW8tY2lSUlNJWkphdXg4ZHAtbGM1MzVmVnFta3g2VVhITFFXM3NveU9XTHowZk1qeFp5emZHYTBPZGllRmlUV3pvS05LVUwwVi12SE1oaTdHZzUzSk5hX2RTZW9aSUVzNzh4TkNybG5RVGc4WDhRRGpyVml0c09yQ3UwcW9MSFdoY01jd1Z1M21XT0JWZkFkUGpHdUh1N2tmdzVsSEdrcXXSAdIBQVVfeXFMTTdRWjBpaFlteVllQVpzSjhsRXN1azlTSjhzUTNzVThFYlE0LW9yc3o3VkZQRG0ycWhyejFhcG9BWDFGdXZKS010VDVpSmZBbXUwbmRlYW8wS3A3M2dnajFWckp5aF9vOFJweWZGaTFhRVR0ZzAzTVd4eVE2SDBmLXFVWU1CaHJjd0FKQi1fTnpTOEdhbHAtVDYtak5xaGxHN0dZSE1zdDBDWmRzNVVSNHAxN2RhZmNFZzlQOTFBOUZXTUFGRDZxZjBOcktvcGE2RVF3?oc=5",
-      "published": "Mon, 21 Dec 2026 16:10:18 GMT",
-      "source": "ABP Ananda"
-    },
-    {
-      "category": "cricket",
-      "lang": "bn",
-      "title": "ক্রীড়ামন্ত্রীর উদ্যোগে এ বার ইডেনে ঢোকা যাবে ই-টিকিট নিয়ে, অসুস্থ প্রাক্তন ক্রিকেটার অবিনাশের চিকিৎসায় সাহায্য সৌরভের সিএবির - Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMzJ4ZlYwNFE2VFlBaWt5UkxpcjNYSTFoaDdkTktlRFpSalBEeGMtS1R4SVRISWpoR2xQZGludnNOdEd6c2U2M2ctZy04Wk5XaVdzek04N1dralJuWmJ6UUhBNlVUaHRCcERic2p3S2pFTnhnTEhyMWVvLWhPNlFqTHBEVmNEcXB3bngxOVZHd0FLaDJ6cVh4OTAybEw3RjYwa1JiNFRzWkR1ZlhrTzlZdG5NbDJoeUNWOWlsVmJ1bGpCQ19pQVJiSjZsOXZic1BGaGRBZ0xaWkt2ajlnZUV6OTB0d3Z6OEgtd3l3ODRkWmNlZGJuWThV0gH8AUFVX3lxTE83WkhtX2hJU19nWmVXaEZ4T25HdTBBU0hxWmw5MW9lMmlaOW0xT1BWZmpxbzFreTBtM1ZzRnFlbWtiSEVIaGR3THU3NDZKWmhEbGZsa2VYX1dwZDZDUklQMTV5SlByWGFxQVZWN3B2ZDZlUnFEYmh5X2JwcDlBQ29nME5uN2c2NzBmWW5jMzhlQ0NwZzZWaFRNNERIeEdUMlpvaklnRmppVTZjLVdvYUdwZXNsb2ZVWFpPS3lLV0U0WTVFQXFXZ1NRNFdYSXotakt1cGdPNnRQT0lHOXc1MEcySTh6N251b1VqZkd2Ti1ETVl4ZVVlVlZxUlVTOA?oc=5",
-      "published": "Mon, 21 Dec 2026 16:30:50 GMT",
-      "source": "Anandabazar Patrika"
-    },
-    {
-      "category": "cricket",
-      "lang": "bn",
-      "title": "আজ সন্ধ্যা ৬টা থেকেই ইডেনে ভারত-জিম্বাবোয়ে ম্যাচের টিকিট! দাম শুরু মাত্র ৫০০ টাকা #shorts \n#zee24ghanta #INDvsZIM #EdenGardens #ViratKohli #RohitSharma #CAB - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxQTHE0Z0NBM29ObmF4T3BKalJtdmpyXzVQZWthcXhUdWJhaDhBZHM0MWstdVN1a1o1akcxUjlsdlJuUjRwUjlYMFctbDlMTTZBZ0p3ZkhJaS1jQ3R3QjBBX1JaREdQRTVFd1FkbEh3dmhxR05rdHJzaC03VlN6SExsSkxHejEzWmwzR3ZxWGlLOEpRa2lsX1FYdzNoWV84TVhEMUFmZngtZm5vNWhZaERsbFFFSWFzSnhNQnM2dTBCemotQ3JrQzI3SElFUWZUVS1KOEUwV3ZqU3g4c3ByWGFPbWlOeC1vd2Z1TUNRbmhRQUZwaVZIU3EyUEhqcUFUR3Q4OVN0dXp0ejhnaktoQTAyeXJoNDhVZ2g4R1lObEtwV3hObGN0Skx5elVHTXZoQUMySURUdUJWZkt2c1VLOXFUbHhEZ1I3ZktBVzZ4Z2FHZnViZlJuTU1TNFhRRDFoX2NXYXFtc2xtVXBYVDd6UjVLTWt0MndXX05zd2N6cEp4YTB1TTY4ZlVPejV3N2REMndoYXBCYzJIV054VmJubVVya0s1dmhWQndZX2pJYlEwZ1JrcXZ1eEdfd2F6Z0NHcVoxUlp0LWQzQk5HYUdPWm1UYVJma08wSlJoMURJMjhmaFRlS2EzU29FWG5sR3RFN052NGtMRnZxMEhsVWh1RVF3TE5FWGNVZHE2NENLRE1nOXFjeWkwTmhnXzBlUy1UdEVBLVNOblRxUjQxbjU0ODNlcm1FSGxDVzUzOUt3M0FobEhTV0RRNnF3S0xockhXZmZGRG9ydUlwUWJuSFdKSHB5Y21MaTRJcWhuemhtVmZpbExEQ1hXdkJPVmlpOGI0TDlMYkJxTnYxRmZYUTRlcmpHWTRhdjhjWENuclVlUGtSM1dfV3BLX0FRSTBEd3Ztdzl6N0hmTloxOU1HWV9VNVhGSjhNQ0tpYXFnOXRsSjJBTW96NEl0d3Q2SnJhNkE4YWxaLWtIYzZfd0U1WmxmY0ctM1hqeUZNQmVzS0VwXzN3OHZ3N2hBZFpPRUtKN3h5RU00YUgzQVZIRHhuSnRoQmVBR2FRQ2cyMlgyUWpkTDkxQlBUNFBBZjduY0xVb1hIYW52bVZKQ0dFMEM0cGRXS0dlQm1VLVAybTZyOU10djN0Y3Jmd0luR05HN0ZqTVU5cHlaZEo5TXZxQzNsWTFLbkhQY2t5M1FWOVM0WDJXdmZNek9lTVVPZ1FMOWJvWDN1SGFSQXRmRA?oc=5",
-      "published": "Mon, 21 Dec 2026 11:06:28 GMT",
+      "title": "পূর্ব ভারতের জনবিন্যাস নিয়ে উচ্চপর্যায়ের বৈঠক | #shorts #Zee24Ghanta \n\n#Zee24Ghanta #LatestNews - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxOdWU2Zy1wNVNpcUtBWlRfVU1oc2pLc3FpSVJBNVplOHhSQ3dRaEI3bjVsOGQ5WFRTZmQ5TDh2ejlKbnhsZ2pkbkNjbmo3dGR2bkVsR25NdEotdHBxaDBiZHJNU3BlZ3VwbW85QUlOSlc3eldzZmU4czdBbFhBRzRZYXNGbzFhSnRBaHVPeEJuZXlBekdFUEhrVERHaG5XTlpCaGM0bU1jV1hTSVpMb09WVVFQQnNGS24tcmFzUldEaDZISktpTHdRWmtvTVpFZDNEVGpINFpHUWdpcURMUlpGU012ZDltS1p5MWtnVTBEVDRzRjNvcHNZc0JNMTJmX0hWNzZ2bkdlRUdtSnIwZUNiWkpmbkpsMko1Y25rNmRTSm5SMVBvVTdXRVhEeXNubkJQcmZTLUFyYzU1WHpDQzBENDVPVzJnMkZ0TW5JaHNSTGJSRmdNbk0zZ1hQdzM0dnVEM2NuSjhJZVl3YjU5NXBiT0lXdmhjWmZIVVZaMUJFbzJPTXlvS1pfMXE2cEg5T2VqX0M0dkNudlI4cXJwdjhITGM5QXN4bUlBRFJyNTJwU3hoTndfN1ZheTFCdUJmUUlzS0Zhby1lR3gxTlFSRHBTeUo4NDdySmx1a1R3VUJrbjd6ZTBFSTdsWDlmUThsUlUwRkZ5emJyYWx2Wlg2TnNSYlZsZ3l4Zm8wMU82Y05QaWV0cjlTQ2J5VFVDc1IzNGJoNVVTTTQ5bFV2Y0JhUHZ2Z1R3WTR5NU9tanBnZXluZlZLVGZUMmIxTkloSUZzRi1IY2Jxa3ZTUFZhemNCOUZwcUlXY08xU2xSQmxuN3Vwb1hRcDVydWcwS2czUkRocEs5NEVaQw?oc=5",
+      "published": "Tue, 22 Dec 2026 18:29:10 GMT",
       "source": "Facebook"
     },
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "bn",
-      "title": "ক্রিকেটের নন্দনকাননে শেষবার রোহিত-কোহলি! মাত্র দু'ঘণ্টায় নিঃশেষ ভারত-জিম্বাবোয়ে ম্যাচের অনলাইন টিকিট - Aajkaal",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlZtMldfYkRpWGdnWlJ5dmVocnRycUctbzhYTVRCZV9pRnFpYlFWUG5GOU5xbFBSWEUxQTBPeVF6Q3pLdzJxWTZJS3h4dFNtWGdldzFYWmFFLTlfdmlMbEhsY0Z3VmRYbE82bVpEQ2xkNUNDVGFBd1ktWkUyeWg5LVZCcE5XNXVEUERYQ2l6OUhVR3hWTEY5Szh4SVhUSUhPRHN1SVdSZUtqUEMtZnR5cEgya1cwdTdzbUF1R1NacXlxZ3lGNkpv?oc=5",
-      "published": "Mon, 21 Dec 2026 17:40:00 GMT",
-      "source": "Aajkaal"
-    },
-    {
-      "category": "cricket",
-      "lang": "bn",
-      "title": "অস্ট্রেলিয়াকে হারিয়ে বিশ্ব টেস্ট চ্যাম্পিয়নশিপের দ্বিতীয় স্থানে নিউজিল্যান্ড, স্বস্তিতে ভারত - Puber Kalom",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tcUdYeU1RaEtRUksyS21NNl9RWk96NTdmOVo1U1dpZWFsZDh2Ymg0N3JtNm05Qkw3Zl8yNlg5SGNfVHhqRUMtRVMtTkVjSklYN2txM2tpT1IxNjFNNUU0eHFwbUd5MDdqSUF2N0Z0Ty13eDhWVXhjbQ?oc=5",
-      "published": "Mon, 21 Dec 2026 15:03:13 GMT",
-      "source": "Puber Kalom"
-    },
-    {
-      "category": "cricket",
-      "lang": "bn",
-      "title": "Eden Gardens: ২ ঘণ্টায় ইডেনের সব টিকিট শেষ! রো-কো জুটি দেখার উন্মাদনা তুঙ্গে, চালু অভিনব পদ্ধতি - ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYklZNEdpbzFwM2xraTRnRmFSUzhMa25DcjUxeS1CWjhselB0M0lUSmdiQnhMQkJ0c0JHdkM4YWQ4TU5UcWFwMjlVSzRuUnhsNkEwZG9NSG5CTFFJcGJLOWdKUHBab0JRQ2dTcDdRX25GZDdPZ01fVEkwM1ZaRUFZNHJ1THJUMm13aXFwNEVST1RtUTdFdDlaLUY4dTJmOW5BcnpiWXZVb2Y3Wlg2Wk1UdjFTNHNaREZJdVJNUVl0RmdtN1VxNXRCd1QyLUk4bEE0OHU3cjF2U3ZodWRWcmgxb2dfWjMzM1FDZlpQdk9hMmU1T0FFN3RuU0JNUnQ1a0xBTDY3ZlZR0gGLAkFVX3lxTE9oZS1wU0ZmalVNMGpBSjV5T2l1SHVyN3gwclltbjNXNUNNRFZBdUhTaXB3ekwyUERlcUxFTGo0a01Uc2QydjJla1BiLTJ0WE04dHVVQ1NDSFZoTEFIX21ubWFNVVk3MExWelVuQVFmNmNnTFdEcHlhVm96aURMdE5ocV9DcHRHV1FmSWtIXzdQRUtiTXRqa3VqZkhOWHBTZ2Q5UnVyRldOSHg0bHVfWlF3N1BHQURJZEdrMlRYMlI0OXFLV2NTbFFiR2lSRlRYM3JlT1NhejF0dHE2TGdrb2tCMmd1d2xFRjJEZ3k5MVhuVGc1ZmtYOVdWRERqSUpiTktIMkx5MEh5SFZGZw?oc=5",
-      "published": "Mon, 21 Dec 2026 17:28:34 GMT",
+      "title": "Shehbaz Sharif : বিরল ঘটনা, ভারতের প্রশংসা পাক-প্রধানমন্ত্রীর মুখে স্বীকারই করে নিলেন... - ABP Ananda",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNlJsUkhOQ0NsLU9PWjNROF9FM0RzX0taTDZBZVVTOXRCMHNUWXExdXJydmNENXdzRHZxWmJmMXl5c01WbGZpLUxpTVI3M2JyeC1RVUZiZzBTX1FjcjdicXFQbGE5Zk5JNkF4WkpoUy0tZnVFdGU3Q0dXMkw4WXVBRlNxeDF3cVcxdnEyU1RoQ1dJTjRzQWJkUURKTWRZVnAxZHdDWEZKWmRkOWxwZ1RKUEVLYUJxM3NhMEZybEU1TDJmM1ZKLTdHYmhEM2I0U0p3X3JOT1hYVUpoSEJWbHfSAeMBQVVfeXFMTUhsVHBJUVF5dFlqTWNSY08tWU5pNWFQUTF5VFFkYVhGOGpvVEFReGFyVzNzbU9fLUhjWGdJcFpobVNOZmxuTXFaWTJjenFaR0lQMnNmYTl0MDBFLUtFMVZaVDJ4TlpaeUNWcDdPQlIxMEZyamtMTXF0RktMWnp1SUNPcERvYllMWUk0WGF0M1FaQms5d0VnYkltekVZbjJmeWFaS3BXajliX0RkOHQ5QVRVTDNmMFhFeVd3cUFCVGFiUXlpN01SR0FfTHhfYmQ1TkFvWjREUG1VY3lFVG81SFlNMVE?oc=5",
+      "published": "Tue, 22 Dec 2026 13:16:34 GMT",
       "source": "ABP Ananda"
     },
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "bn",
-      "title": "ভারতের এক দিনের দলে ডাক পেতে পারে বৈভব! জ়িম্বাবোয়ে সিরিজ়ে নতুন অধিনায়ক, দলে বেশ কিছু বদল নিশ্চিত - Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS2hkVW5mMlAyLWdBa1RZUWVwLW9BOXVQQ1RmTU9KWmxFSksybHFuV2tPYXNqbVhRbHR3RHpZLUpKb0J6UXFIOUhvdnBpYXZwUkUwak5Jb0xXdG5wak9jLXZkOGZaNlVBOG00M29MM3FDeUl0c245Z0lzWlREWW9jQkxDZjhzMkpRSG5KWHlrZDFhSDVaWXJaTWoxSk1PQktXajdRMlA1NkZLV0twQmkzRHItekF3Yk5ZZWtTQWRidXVEaHk2RUUyaHR5dWMxOUNoYjNBaFdyNHV6S1N0V0pUUHlBS1lDc2xJY2F30gHwAUFVX3lxTE94d1R5cjJFcDJLUFFFNW5nbU5Bdml6NVpqLTJSTW5YXzhmX2ZiZ25rM1dzRHR6Q3M4T1l2T3pmMURYYWJGNXE1WVVjZVFmSGc5QmtkZ3hub3BZNmp6SUl2eTNiT1BKMnYyMkZBSHV1WElYZW1Cd256RFA4S25YcG9lTGwyeEVxWlh5QnRPY0JvMENHMDRGT2t5dEZDT1FUSGoxckNDRElHUUw5a2FBUzNkU0hLY0xyR2t2cU1wR2RpWkMtTzY0SW5jdWlhOGp6QmJnX1RZbVdSWXF1a0Vhc3VEVzA4d0ZDZDhpNXNiU3ZCUg?oc=5",
-      "published": "Mon, 21 Dec 2026 11:18:34 GMT",
-      "source": "Anandabazar Patrika"
+      "title": "সংক্ষিপ্ত খবর (Short News) - India Hood Bangla",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5CZDMxRndiZXYzU21DUXlVZUphOWhCU0xBWFVBbHRPbEFCUVp5TEZ1LWxaRkdXdmpHM3ZqaUJhZy0?oc=5",
+      "published": "Tue, 22 Dec 2026 15:41:09 GMT",
+      "source": "India Hood Bangla"
     },
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "bn",
-      "title": "আজ সন্ধ্যা ৬টা থেকেই ইডেনে ভারত-জিম্বাবোয়ে ম্যাচের টিকিট! দাম শুরু মাত্র ৫০০ টাকা #shorts \n#zee24ghanta #INDvsZIM #EdenGardens #ViratKohli #RohitSharma #CAB - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxOT21EVEtCT19MNDN1WDVvVndVajlYMXo1Q2Z4Wmx2SWM1MHBPRXRNaFJST1hGZnpaMjJKaTlTOVBxSHhqRHVRSmkzTmRsaE5aMEVpR2xZMjV1WXZ4UlBPT0NTcDZYMC13bmJzdFVtWWVOVk1wVGZiSGdRQXliaHV2TUprdFlGb2NHUUNTcGI1YzZ2TzdqajhDaTdFRFRrbU94dE9KV0huTTNXM0dIUUd3aWU2WWRtR3hKN3JlVzYzNk9Rdy1OTXo0TEtPS25MTWtMWEJ5dmI3MW5uTVZaLWp6Rlp3SWpTNGFVMzhUWGtMT1pVcE9IRnJjVjFreGZ4YjVDcmJqR25XVDFoUnRSMXdqdEZ6anR2aTE0TXAwYmNwcnFOeEY2QTBqelpPYzZuSDIzQ1FzTlJyS211Z1hvY0FvSjA2aUxDSlBGV1otWnhoZVdwUTFvb0FVRnlzbThnVEExNDItVTc4ZW4xVmNyMUN3NDY5Rzd4RzZkRmlTNEVMRG5fU3M1T29NaHRIYkJWTTJjT095ZUUyTUd4S3o1WnVRX1VrMXRmWTVlcFg3R2tMZ1dCRjJHSHBHUTViSU94MjVnb29Va1k5Ukx6VXcwOTNuR3pBVERsaWoxbW9zZ2duYTJIRUJJbGwxQVhiblNaalIwMDNReWtYWU5HRHRvMGhnVFpiSFpndzBHNUdZZGk4bjNVb1VNcjI0djVJYmhOVE9ISktIU2xpVFJtLTgtUmdVbDRIR09tMzJHMWYycjNjeVZEVEpuWFJDQnQ2UVBERUtRYlY0cmcyQmZfRkhENC1XMGRNUXM2a2dGOFlNc0E5VTBSSmVRNW1qemdfdmx6ejd5NkRQWG5mcDR2LS10N1RwX2dhMWVGQVhZbDRxcEFxV3RCaW5VbWlSOFFSZGtFNGxuNVdfblc3XzRrNmtqRHIzZ2dkX3Zucl9KZWVvZi1hQmpwd0FqMHdad1Jfa2l4OUZUdnVnM2tMNDNCUGR5UGRhWXJzd0NrdWp0TEN3bTl2SE5PcUs2c19jbmZPdF8yZzZyV3NmVDdTWnNUVXV5U3ZiZTlqSWFpNk85RUJpUE1haGxXWDJUY0JDSENnYTlUU2doSzQtWjQwS2hrd2MyQjFiYkRGbC0wMWJiZUpzZ3ZuUW1QbTBGSllUdjhDcWc1d3QtWGkxR2xlY0hqOTItazYxRGZMWTd1VTNKUUdMMHpSbjZxeEd6QWNSdkNIYmtnT3R4VUJzRw?oc=5",
-      "published": "Mon, 21 Dec 2026 09:46:51 GMT",
-      "source": "Facebook"
+      "title": "পাঁচ উইকেটে জয়ী ভারত - Aaro Ananda",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVFyREx2WkhRSXNtMGFiSWlTUV9uTTQwWENER3U3NGJfZEFQUERsTTN4dHBRNEtCNWZjcDdkeks2VjVrQ081NnhwOTNLRVIyU00tR0NpdDVwUE1jNmNxV0J1ZmxrS1VLanBhUXpMMmlwQVlxWFNBUTlORktITGxENTE5T1ZIVDJ1Y1RLbVNjZmRCRGM?oc=5",
+      "published": "Tue, 22 Dec 2026 13:00:00 GMT",
+      "source": "Aaro Ananda"
     },
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "bn",
-      "title": "বৈভবকে নিয়ে বাড়তি মাতামাতিতে নারাজ শ্রেয়স, মনে করিয়ে দিলেন দলে ১১ জন ক্রিকেটার খেলেন - Aajkaal",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObnVpZ2JBSkF1RExCUnkzU3BNYklfQ2hIMU80U2dIcWpPeWl5Tlo4UGVLeHhGSlM5VzJqaFJwdTdjUVN6TEJEcVZhZ2JXT3BoSVJpOVlQYVJWLWV4QnNxWl9YVXB6TUpBRDlwX3lLSGMyaDdTbUplcWg0MkU4WEFEcnp6ekpWLUpIdVp3VlNaUGRMV3pTTkVEOFZyYWQxZVVUNDFXcEtRQklDR211NmQ5MExnV3FqeXA3TVY3MVpKRFZRRE1VeFVSbw?oc=5",
-      "published": "Mon, 21 Dec 2026 16:33:00 GMT",
-      "source": "Aajkaal"
-    },
-    {
-      "category": "cricket",
-      "lang": "bn",
-      "title": "Richa On Harmanpreet: নন স্ট্রাইকারে থেকে হরমনপ্রীতের ব্যাটিং দেখাটা চোখের শান্তি: রিচা - ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFd5Z2ZoQV9XVTdiQ0YzRmFaUC1fMzFhOG1NbmFhZDNQdHdZanBFQXdFWWtoT0ljUk1WMWxEQm1OajhXYk5qYlZzakx1bjNpY0U5dlZlZUJIeWpXa2pvdmh6TjVmNnhiZDdrdk5URE1jekEwQ2VvYm5IV0pXeENBdF9TRGFxdVFzS1RJVHpfa2VaSDhnV3lmOWVlNm5vWDFXZVZUb1FQNTZNRk9hT2JrWDNQWENnZ245OWxsZmR1SDYyU2w3SWMxeWhCd9IB0AFBVV95cUxNZDNuRUZqRXM2dFFxS0Zib2dDY0Y5UE5GWXJibFpKQ3pnRU5DeFc0Sld1MzQ1MVYtVm5STkhXeFdyOTM4VURiOXhhRlNMLXZuNFVPNHpsdGVIdWo3dFM4a2pyeUZTaEFLU09vV1pDY21VbDNHZzBsbGZURkh0UDQ4LVZabXUxamtuZ19WbkRnTHhsU21jeEdLTGRRamFlOXZtTFNZR0I3dDh1X0tlbDAtTVVwN25uRlRLMm5NSE9QNlM1MXBXc2hWMm1RbkZweFlV?oc=5",
-      "published": "Mon, 21 Dec 2026 17:13:04 GMT",
-      "source": "ABP Ananda"
-    },
-    {
-      "category": "football",
-      "lang": "bn",
-      "title": "'আমার হাতে যাদুকাঠি নেই', 52 কোটি দেনায় ডুবে থাকা ফেডারেশনের দায়িত্ব নিয়ে বললেন প্য়াটেল - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ3loUHE0X3pMcXhSaU5nTDZWczFUUEgtSmstOElsU3NZUWF2cWQ0bUpsXzdxQlpsQ3QtR1NNTXpoRGVRSGxCWnZGbVJNSDhQYldObXhacFpvNzN2cFFWaERWVkFYVjVkV0Z0R2RZZjUyTXlyMHozYU1NN0FDMkU5VzltYlFBaWxLUlN4TkpablRZOGJ1VS10RzNpV3dOdHZRamxsUXBXNVpaak5Tc2NFSTJ4UDFQaGs5dWFERVVyNnBfSlHSAcgBQVVfeXFMTkx0RE5SbHdJUmpraGV4Zzd4OTNiSkdNcldaTk1jd1pkZTBjX2hnaEw0NkpHV1V5MEVFbFZFNldZQVQwTUlQOWVWYjg3TXFyY1YtSzZQZWk0YlhIOGc3U1ZkUE9hMVZTUHJFWjA4UEpZVEpGeHhTSTkxZ2VYeXJCYVdNWnVaRUU3bHlQckZCOTd6S1JIcC13M0xXRHp2T0lJTFJmeFpWVjN2NnM5YUhTaG5tcldGazBWNkk3S3QyeVRRMDJRellLYnU?oc=5",
-      "published": "Mon, 21 Dec 2026 10:05:28 GMT",
-      "source": "ETV Bharat"
-    },
-    {
-      "category": "football",
-      "lang": "bn",
-      "title": "‘ভারতীয় ফুটবলে টাটা-রিলায়েন্স না থাকা চিন্তার’, ফেডারেশনের দায়িত্ব নিয়ে বললেন প্রফুল - Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPczNVQmlIVGFvNlVlSllDekZEa3lpUDZtU1ljcjUzNHRQU1MzekpweXhKTHAta3dFYzdCQzF0QnZtVWx4RkNlUzFhS3UyZDFtSzJBVmY0OEIydVlaREM1VzlVSlpZWlVXY2pnOTJWTGhZMUxrTU5oNUlDdUJzY2VielBrb0VzOXR2bi1vSkNHUXd0X2pDeUw2TGo2bkp0dkJQdHlzMHo4QVlqakZnU2VqV2tHdUE4dzZHS0NKN1NPYThDQ2duaTZtSS1tR0LSAdQBQVVfeXFMTmc4THNYeFVvc1FUNm5qN0lObUozOGxyMnFROEV2UlA0YXFPNUoySFRzLUJPTXFIcFgwQ1lra3dEQWVFNnVqdmlDUGczdUxSMEdKa21NRnlma01tcENiLVh5UkZIdVJpS1R0aDQzRUJrZWdEVEVoS1Z6ZEZZbG1VWEQwOFhoVjBJb0NiNDhrTjdkQVFvTnZTQVpzUFNWQjhzU1lnQmdOQXBUUkRqTHplejVqY2liZ3o4UkN3QWlXakpRWWtiYXh0OWJCWXVoSGw4OVp1OGk?oc=5",
-      "published": "Mon, 21 Dec 2026 07:01:09 GMT",
+      "title": "ভারতের প্রস্তাবে সায়, ৩ বছর শ্রীলঙ্কার জলসীমায় ‘রেড সিগন্যালে’ চিনা গুপ্তচর জাহাজ, সংসদে জানাল কেন্দ্র - Sangbad Pratidin",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeno1MHlGaWdFZjBjeUJnLUl3QTltano1a0JqX3dCQVozaUtaWFQ3UlMwVFlSZ2VlWkFSaHhaLVVTaDJoTU90V3NGd2xyWlU1LTNjRWRXSTJBWVJPbzVJbzl3QUJmclVYdG1zekZhcXRZUlozWW15bGRIeEhyYjMxblZtLWUydXFzWEh1WEktS3lsbUdOREpMLWl4clhxcm1RWTdWdGFYQmk4TzRMVE42SEUwOTBzMmlh?oc=5",
+      "published": "Tue, 22 Dec 2026 13:15:00 GMT",
       "source": "Sangbad Pratidin"
     },
     {
+      "category": "news",
+      "lang": "bn",
+      "title": "Bangladesh: বাংলাদেশে লাগাতার অশান্তি-প্রাণহানিতে উদ্বেগ, হিংসা থামানোর বার্তা দিল্লির - AajTak Bangla",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHNGdWhPWlRmLXRjV041LUV6c3NMVGFrM0liaFJXdGlhS0ptSXVOdW9OUll5Y3dZc1QycHl6R1JVdUtfQWRacG9YbDF0YURic0FLeGFWWl9tR3RpeUM4VTRxVjMzelU4Umh0OU5aYkhGd1VWMGpkX1ExRWRGS3dRLXBVT1JQcXNUSElRdGd0b3l6ZXFDek5MMHVrbUZEa2pnTzJlNXJkZFlhWHc5bFBVY0VjWVNWV3VmSHcw0gHAAUFVX3lxTE5rbzhWTkdzSVhjYWxnS1NWVnZtMFgtb3hjRFJPaEtCY216TGdfRGVKYm5aNEpOaER3SU9DaXFrRDRKX3NNQ010b1VJY2NQNmpManR2bTl4cWN6Q0lPOEZ1NWdHMV83MDM5OXFkeXBaU2FJcFN5U3k3czBVTnJObVpxSGRyRmp3dU5pTEFTRnA3TU1HWlFDWnlldWNfTW9fem9QcDJOYzBuaGtCUW1vLWtxYW0xTmZ5VkJ3Sk1kWUFNYw?oc=5",
+      "published": "Tue, 22 Dec 2026 13:03:28 GMT",
+      "source": "AajTak Bangla"
+    },
+    {
+      "category": "news",
+      "lang": "bn",
+      "title": "Bangladesh News : ভারতের কঠোর সমালোচনার জের ? মন্ত্রী ও সরকারি আধিকারিকদের মন্তব্য নিয়ে - ABP Ananda",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0VaUnFKcEJxRUlIRzZVZVN1M1ZLRTFuVlVXVUFwUnMzSG1paHpsUmpsNHZrMmowY2ZYbzhNVmFWNWZjak9vaElja3p2UlZMNllvN3hrRjdtLUM1U0RKenZ6WnF6UmxOWDNmQUc2TzVxQjBOeTV3dGlDWHNVT0hhMHVoQU9tZmxXdHpBX3VUanl5Y2g1ckc5ajlMcjlEa2pGUVdaSjFzRUtGcU9sN0xySVBaeFhMczJRODdkLVloc0ZXY0h2NV9yNkxnR29vV3V1YnoxU2NTNzg1NzV5VmpjU2hERkdFdG41Vl9JcTRCb9IB9AFBVV95cUxOcnVEZlZ0X1I1ZTFONDFfeUNIRjBkdkozZUQ3WkdrVEpsRTlJMEVnTUhMVV9EU2lsVlJHTlZOLXRfamYxeWdRd3NUOWpnMGhrV2JjdTBSSUVQVW04M1lvVHc1U2NfaHNsMkZqbzVxOHdPYmtIOWptejNwMHFraE5tdnM3QUp3RVVZdE1vbWd1Q0NQdzAteHlHc2JmVWxzZE53LTcyNDVjbTBtanFxZEdQa0dQR19rNEJxT0dKbWRuWGVIQ1VKNThWQnhYcEdLQmpJbHhqeHpXSGFuRkMtREczNmh5U3JuZXJTbkFWb1Z1MDRsaWw0?oc=5",
+      "published": "Tue, 22 Dec 2026 12:27:01 GMT",
+      "source": "ABP Ananda"
+    },
+    {
+      "category": "news",
+      "lang": "bn",
+      "title": "সিঙ্গুরে গাড়ি কারখানা, কৃষিমন্ত্রীর মৃত্যুর খবর…! আজকের সেরা ১০ খবর (২২ ডিসেম্বর) - India Hood Bangla",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0NqMnFoazdGeFNyMGdkRkMyV1hBLUtoUXRaOUR3cGFOZDQzSTYzNU5tQzdHYzVFZF9hR3gxdXdsWDl0NjQ1d0dxVFFJdE9ocE52LXppZHRneEFPbVozNmdoMWZBMlV3ckhtWTEwcDFRaElsbWU3Wl81M2JXUEZpazhhWDdzSjJCU200NnlaUWppZUhTYjdxQkRkY1RpR2RZOUcyZU5MNnp6WjlRNVJv?oc=5",
+      "published": "Tue, 22 Dec 2026 15:29:49 GMT",
+      "source": "India Hood Bangla"
+    },
+    {
+      "category": "news",
+      "lang": "bn",
+      "title": "Sheikh Hasina: শেখ হাসিনার প্রত্যর্পণ নিয়ে আগের অবস্থানেই অনড় ভারত, বাংলাদেশে হিংসা থামানোর বার্তা নয়াদিল্লির - Asianet News Bangla",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQby03YjlCaDRkZEVIekdRb0JNNFlfNUR1c2tPTU5iNjJSQi1HMWlkSFRyRW83RW9WbjdYSXZQbU9uRllZNUQ4a0FPeEdxMGpEUjc4S0puZW10c3N5TVZJb0F0TUtNN3hEa3dtdHBRdXhROGNmRC1RSF9nUkxId2tlMTZ6TGU4UDlEbGYyeUhwM1VkYVRnbVZNaERjQWNDR21KLUt5Q2tvbFZsTVJGVmxCNlF6VU8xSWVsOHR1bk5YUDVGZ2FHX1dF0gHMAUFVX3lxTE1kWHlMalhQeWNpUnAxTjlXTlpvc0p2Z2ZoTm5MMFNNdWhxeGZscVBhcHB6WjhUaTFXUFBHSzMyT2Y3YzlVSzZjQWJMVUFweU0xejUxSEhjZWhwTGJYMGV0LWpaUno5aHJXLXV0TlBPSFRQWTIyVTg4X2FLeWhaOUM2M0lBaTM0bjczeFk0X0NpOVU3RURSck5MZkd3bWwyNHR2MmR3Z3NqLVh0d0NHZ1dpWGcwXzFBR3hwbzJKSlFnZ3U2dDhoUUJndEJOaw?oc=5",
+      "published": "Tue, 22 Dec 2026 15:13:07 GMT",
+      "source": "Asianet News Bangla"
+    },
+    {
+      "category": "news",
+      "lang": "bn",
+      "title": "দিল্লিতে বাজপেয়ী স্মারক বক্তৃতায় ভারত-ভুটান বন্ধুত্বের বার্তা লোটে শেরিংয়ের - Aaro Ananda",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmpzRzRQSndRY3N4ODdhQWdFVUtTclBGS3dIcWxfYm1LbG16T0h2aGdmMU1BWUFuZVp4dDRCMUQ2SW9rejZwaUNFZjExQkhzUk9EdzdfQjQtLXJ5T2dtck9XbUZtaGZNV0tmYnR6a1FnMVdULUE0Z3l1bUgtcmhHaks3QWlvTEJBcFp4NEpWSDU1N2c3Yk5ZUTZwUndtTUFSLUZFWEFsU2NDREdydUJnYS14UWM?oc=5",
+      "published": "Tue, 22 Dec 2026 14:15:00 GMT",
+      "source": "Aaro Ananda"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "বিশ্বরেকর্ড ছুঁলেন মন্ধানা, এক দিনের ক্রিকেটে ১৫টি শতরান হয়ে গেল ভারতীয় দলের অধিনায়কের - Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamlOdWpEbmtJSU9UYUVDRjgxcDlSakt5N2lLZkpOTV90TUxnLXhNQjAwVWJkMXk5Y1lUZjFlbkRXc2EwMy1DU0Z4ZXdBN1RJRko2RkVlS2NPVGhpYnAwdWgwdENnazhHQjJ2eHRPLXROZjJCXzk3aEhTYVNwX0g0TG1DZFYxSTRKOHVxN1ZQM0ZDWjA0SUJPR0d2YzhicDVIWHpYeENmN0M0aThPVDI1N21DMVZhQWwwOVVna2l3eldMUUY2UnFsaFVqWm9yd2t2XzFYZFRWNjE5Y19wRmx4YdIB5gFBVV95cUxNMEJQQXNDTE5SeUd6bzU1RG5JTkVBTlF2bXZtb3ZMaU1TMXl3MnJNUTgyVUE5bDNTdU9JblBMMWdjcF9XdVJPYUhERFRQV01OckVaY0MxQm5ZT0FGQTktdzR4SlFLSmtQc3lpWGpxUGJJRFhwVUdfZGMzakEzR0tuVWxVeU50Y2VHNjYtcXFZZ0ZEbklHdFlIaVRIUzBFS2xIMEp3TVhjaTZGLTNGSVYyR1VLQ1J5LUJ2YVlZTEVJSmUwTm1EOUNQcUJRSjJGdk94YVhKZDhDSkZhQTdBbnBKNjZ6d1htUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 15:32:25 GMT",
+      "source": "Anandabazar Patrika"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "অভিষেকের ঝড়, অক্ষরের ৪ উইকেট! শ্রীলঙ্কাকে হারিয়ে সিরিজে এগিয়ে ভারত, নজর কাড়লেন বৈভবও - TheWall",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1FBNXF5ZjQtYnlVRHJTV3FoZFRwX0VIYk1TU2E3eG9TZUNXUHc1b0RIYnBaVGY3ODJnOXpmUl8wZGFiOEJGLXE3bmxmeXhHeWtrNmgxNjBrd2tZajV3VDdPTnYwSHdoQXJXeGZFeWZpaF9UNE84clNaNmRWZk9EZzlHOHJFb0dVZkEyN3lScmE3Y1pNZEtla2ZmVlpLWVN3dDlPOE9STS1XNnJRdkxIRFBJZEpHU1lISDdYLWlGMzN6MFFUUjQ00gHMAUFVX3lxTE1WNTFxUlFIRnJrVGZXNW1aam5YWmhOY0xRLXRHdy1UbFV5YXNPSDRQUS1GcThGcFZzQnRsNm04Q3JOMURhV2xfeEl0MFZEOS1hYnVsQzg2NzE0UU96ZUR1aUp1NzNhM1FjTks0Xzh6Y1V6UUM1eU1WYldXalJheFpnZV93ZlNKU1lmN2VJSEhVenN5VXRsbjItQ2gyMXBnbEJVRlJBRXJWUFBnMnVMaC1iaDdka0szQkV5R0xuVVFvNTlBY2hiQ2ljbHQ2dQ?oc=5",
+      "published": "Tue, 22 Dec 2026 18:33:59 GMT",
+      "source": "TheWall"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "কনিষ্ঠ হিসেবে ভারতের মাটিতে আন্তর্জাতিক অভিষেক, ফের ইতিহাসে 'বেবি-বস' সূর্যবংশী - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa05ZZndGUGZnc3Y5WFowamt3QnhZbHNMVXp3UlZsQ2dfaUZweEpSS0lMcFJCbW5HWG8zQjhHeG9hQm1OTUo5UUF5WGlZZkw4SDhoNHdBTHh4b0dfQkJFbHdxZUZDZlRkYkZJUDdIcVpkT25PNGlUdDJvQ1loMG9vVzg0Q2JiVEVIVnlsZFFZam05d1VscTRXR2xIUEVwdEE3eElxRFVWQmR5ME1SdjRDVHlrNmRwSUdIR0tvb2RoSkxOV0M1S0UtLUdfZDAwUdIB0wFBVV95cUxOMlg2clVveEFiUkdnZi1KakJUaDRjYURRd3UzSGRNZmhiUm95YldyZ3pIM25nVFVXemRvRGlnek1VX2tSc1l2cHZRd1djSUtPbjJLR1ZRQ05yaEl4WFlzcWtJZ1VjNThxTTJvNTMtc0Jfc2hJLUZxQ0JRbjZVOHk4WGJlVGFURTRodDg1czZWakFsNzdxRVlzREk1Njc2RlJ3MWNDU3NxeTRLajU4WXJpV2VsVU9yUmdXeW02NWxuYmtlakhrcnZqSHNLWlhnYmFZaTJR?oc=5",
+      "published": "Tue, 22 Dec 2026 14:03:24 GMT",
+      "source": "ETV Bharat"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "অভিষেকের ঝড়, অক্ষরের ঘূর্ণি, শ্রীলঙ্কাকে উড়িয়ে T20 সিরিজ় শুরু ভারতের - Ei Samay",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQVFETVVkMkxLdWVodWc2Z1dTeVJWczdDamc2QjVkMldBand2WnYxREx0SjhLSE5yby1RZHg0OVdLOHMtSVpLRk8ybFEzQ0ZDZjFRaGJZSldhbTQ5ZUYzWHdxVlA2ZGdxRE9fcHNrTWVPVXJxZE5SWWliUzBXdVJkYkhJUHJxUzVMOE8zenNuN2ZvQVZSUTRpMEV0aFk0Tk1EazhwS1NTMW9NeXZJdGp6TzE3QU9TNjhaR2ZMTjVqNkVPQmgzODg1NkM0YjhYQmxCNDQtdjVhS2d4TknSAegBQVVfeXFMT2FBcm95NnRPUDhoX1NSbk5jUFhnQ2YzaXZtUTJzMnlQZmZjOTJ2M0VQV2g1djRiTXlmM29KbGlpRXF5RDluTUo3OWtXanhuN0xtU1JLX0RnV3NCQVhwNHA0Q2dZNE9Xd0dzVjA4c3Rmb1puY3NOR0FxblprSXFIVmxaVXRMMnNSNExVdGlpLTVDcU9meFVOaTRDWUJET1J6c2VJem5wazAwMUtGVzdidUNCZkEtcnE3QTVnNlU5bGNkdHI5SGQwaF9hckotTDNoalROUjAwcGdNeS02VWdWWHE5X2ZWaV9UZQ?oc=5",
+      "published": "Tue, 22 Dec 2026 17:42:52 GMT",
+      "source": "Ei Samay"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "‘ভারত সবকিছুর মালিক হয়ে গেলে বিশ্বক্রিকেটের মৃত্যু হবে’ বিস্ফোরক লোলিত মোদি - India Hood Bangla",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUlpU0ExRkdEWE9BUW1uMlp2MWJTazFxRl94ZVJUSlo2dTQ1WXYwRzlRZlgyUExxV2VwbDNQaXBTQy04STlRZWJwNFI4OXM3RTNNcGVNZkFJRkRSYkk4cmlFb3dGQVhoYnJXaXpSdVhIakFfUDBBckN6Y3NrQXhIRWhaUFp1Y3hxNC0yQlJXSnZyamJlZEY1aU1rbw?oc=5",
+      "published": "Tue, 22 Dec 2026 10:47:18 GMT",
+      "source": "India Hood Bangla"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "India Vs Sri Lanka 1st T20 : অভিষেকের ঝড়, অক্ষরের চার উইকেট; শ্রীলঙ্কাকে হারিয়ে ১-০ এগিয়ে ভারত - AajTak Bangla",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDlPcHNLeFQ4d3Rmbkx1QkZUOVFlc1ZocE5oMGgtVlBUV3RIczB3QUcyYnBWX3doSjNsUU9JR3kyMVFLUGRVQmgwOEMyUmZfVWZrWFhHRHE0TkNMalg0TVNQZFM2c1hmZmFIbGdxSFptWUZVbThsZkd3ZGcyWlVKMXJ3dW03dmdOazI0SEhJeFduWGdYcXQyeFM0UE1oTmRUZmpOMWJMaVBQWDB3TzR6ZVFpMHZCSWJwMlVGaVFROW0ycnM3UTJGa25QWTBUMGdUd2QzVzVB0gHbAUFVX3lxTFBIWExrTlhKUjZSZzFGN3NGTEk2R3dxb1BsWmthbkxvaXpvdHV5TGZxZm9JQXg4cmNCTWpQWmowV1ppNGlESnFEM1dLaDgxM3hQcXZTaUt2cV96X0FRM1Uyel8tWHF3ai1NYzZwQmVIbW01aVZoVDZINzQ4elV0TzRyaW0tNmhmSTdHZVIwR2hHYlNNNlFEblZyd0lneG5CVlp3QWs3WmU0bEFuYUZyNTFYVjNtWW1RNEF3NWpwQmZrNnRhRVBJLWdPTVpmaVpUTlR1OUJYVnVzU1c4TQ?oc=5",
+      "published": "Tue, 22 Dec 2026 17:48:34 GMT",
+      "source": "AajTak Bangla"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "দুরন্ত জয়েই শুভারম্ভ ভারতের\nসবিস্তারে পড়ুন: https://tinyurl.com/4d7y9s85\n#TeamIndia #INDvSL #Zee24Ghanta - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQa2ZmM2c2ZkU4WHBoRGhHTnc1QkZSTGNyQUxNY0R5S3JrRXg0LW9yV0ZlR3hOWTdCb3dzcFk1OWhEYUltbGJZUThlWkllWUo1M19BeldpWURqQTZ3WENodk0zNEV6WTlTRHF2dDloZkVXa2hGTkRlX1NMYldXMGJ0X2N0Z0JENUhPUl9KeW9RVUlXNEJzRXlwYkV2SHFiZkNLcjBVSFJwaW9oQVJNOGV0NmVLWmtLWFVuRXdPai1JQjNCZ0R0VGxvQmNYejlteFdpUXNfSlpEMDc2cWNKTTNUaENnMVMySEFFb0F2OUhVR0xHVXZoT1JNSE5teVRLeUVoYkRoeEE4bW80eGVFSEVKbzMzaFBqR1ZpdHpka1B3WXJoU2VOakxKNXBjcmZ4MDdlU2MzVS1jZ2VzZjEzTk14ZnQtdkt6ZGVQNGpraGdnR2ljcmdLME9CQ1ZRakNMQ0g5WXRtR0xxeU1WbEdDNHlGQy01bGZ2SGtHYW5IX2lwdGVxNEo2MkZEVUlfX2RqOUlQb0tuU3VnMzRONXo5NHE2MXEwX1JONXRRU0RCcmRXS0hfV3d0cFZmOFJheHVXbk9yZm1aY3RWeUZaMXNTWVNVRHRZeGQ3Z19NTzI2VnJUQmFOaUNhQUJac0ROMG43MS00QnBjVXJRMzVZRmNmcVFOOS1zR0ZQRXg2WENuT3RmQVYwdU9xZEg1VTJLVVBfU3lYckxiM3FmRnl1SlV5WjJJNkM2eWhqY0pIeDVnY2s3QjE3ZnJOd1lWeUt0SE5OS2tfRndxRThPaXpjR3VZZVlmbFR6Zw?oc=5",
+      "published": "Tue, 22 Dec 2026 17:30:23 GMT",
+      "source": "Facebook"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "বৈভবের নতুন কীর্তি, ১৫ বছর বয়সে দেশের মাটিতে ভারতের হয়ে প্রথম ম্যাচ, তবে ওপেনারের নামই নিলেন না শ্রেয়স! - Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWhPXzJaNE1weS1xclRGdTFvWHljeE0tNThsX0JQSFl4VHJWSHBsNnZnbTF4d1o5bE1yNUJERkFLTzhKSl9wZFVkRnAtUXJwNGNLMVZoLTVQaDI4SEtLdTE0WnRZSll5bjhGMG1UT0NDaExCUlNIbmNFRnNWaHlqcHB3UDlWUkQyYkU3b1ZSX3F2bUVobzJrUjdCdHMxNmlTZlE4SXhkRmtXZlJYcHp2OWRCeEkyMV9FRzlLU2hlemRsTkh1QTh5Sm56ekcwUF85NS02WkJQZ0xOdzRsMnfSAeMBQVVfeXFMT3FvakdjNW1DTWVId0l6YW0wQ3JZWmxoV2M2T2dYUElYWExWUmpTU1BqWThCMjRWazl5ZFpEZnJuSEZXVjBwMWJEdC0yZ2ZvSDJIN183WllLY0lWZjZPaUg0WWJzeDhIVVUzQzg4SmJvYUdVaFc2Q2pBOGtsU0NXc2ZGMXRnYUNvemNWVXByYlVNaC1LZ0hWcEEwamhyRXk0dUw2a3hHdExMa3RfdGFYWEFobnEyQ1hjVDZpOExRYzI2VWRod3FETjVNbXhlOWRMdHI3TWZEMU9UWldMMDI4ZnUtYTQ?oc=5",
+      "published": "Tue, 22 Dec 2026 13:05:41 GMT",
+      "source": "Anandabazar Patrika"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "IND vs ZIM: জিম্বাবোয়ের বিরুদ্ধে ওয়ান ডে সিরিজে ভারতের জার্সিতে দেখা যাবে না যে পাঁচ - ABP Ananda",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUVNbHNVTzB1S0hDUWVuUFJjeG43MTVfQVgxcndXeE5sTXRLZDBLRmdfZmJvLVdDLWE0UmVOZW9pdjROcERsal9kZEd4ZnpjeHJXSWNIb083eXpKTlhWNXhySzJhRU9NSExOSU5qdFh3Sk9GMFR1eHdmWmFGTUJ1X0tlLWVQc2ZkY3REVGNGYnpZN3U4VlVjV2JDUklTM29Eci1GVWlJVjc4dTZwaDRITXRSSmlIUEVKel81ek44SnV4aEMtR3B1Q0tzc3ZYelc3UzBrT21ubmrSAd4BQVVfeXFMTkF5eE1ZQlN4aFk1YlZZT00zczlvMTlQV2NiWTY2YU13THZTRUdidHg1YXJVaVg0RDhaeDEwNDg1ZEpQYkdRRVlJblJHNXp6T2hvLWdMVnhLUzBpYm5hWlZRUFR0MEhQSW5XYnJMazRNS2N4dTFUN19TeWhmM0lDcWlrR2dTaXZmNUIxSDZ2OFE1VGFzTWtZbk9wbXc1LUw3VUZEX1phbVRqMXROVGRaNzA3aFNOZHBuRHkxQ2V0ZldGdFVnaUpIQjFQX2RQR2gwR25STnlDRUVNQzk2MDhR?oc=5",
+      "published": "Tue, 22 Dec 2026 12:55:46 GMT",
+      "source": "ABP Ananda"
+    },
+    {
+      "category": "cricket",
+      "lang": "bn",
+      "title": "দেশের মাঠে প্রথম ম্যাচে নিরাশ করল বৈভব, অক্ষর-অভিষেকদের দাপটে শ্রীলঙ্কাকে হারিয়ে টি-টোয়েন্টি সিরিজ় শুরু শ্রেয়সদের - Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVhlZmU0SHlWUG9ER1pFX3NTRk0xSkJtMUVia3l1V3dEOEpaOV92UDlJTDdDa0VOa1B5SENJOHNCMHk5TzRKU0pqd3BvVkdwWjlsMV9aSnd3Vk81ZDhsQW9BQ05fU0ozenNzNmZBYVBTaXRTdGpha2IwUHp2RVBHM1dvQlJwRkIyekJCaDh1cThzSEd1S3AtcE1iakNqc2ZZV2hmM2FwSVZtcUYw0gGyAUFVX3lxTE1HQnhJdFhCeW9YUlpSb0YtWnI5OE1HcUNEalF6ZmRMYzhWX2dPV3F1NHdmWlVmcHNZdUhZRzZqcml6QnNGTEV4RW5mV3V0TGQ5V2RKbl9BUlo3ZXZxVVAwdDdmZFZ5LUVaeWZCRHEtMFdQWFdxZ0hwLVVzcUtZRzJucFdrd19GOW5kbE5TRkhVX2tjeGZYaHJKM0JqR0kzNmgtMlZsQ1V5aGs3YUg5TEh4elE?oc=5",
+      "published": "Tue, 22 Dec 2026 16:40:32 GMT",
+      "source": "Anandabazar Patrika"
+    },
+    {
       "category": "football",
       "lang": "bn",
-      "title": "‘আমাকে সাহায্য করো’, লড়াই ভুলে ভারতীয় ফুটবলের উন্নতিতে কল্যাণকে বার্তা প্রফুলের - Ei Samay",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU2JzanlCd3lZZDltQUVUNVFyN3hfRzZjMVlhSDlQN1QySWtJNGh5OXIyMnVtVWk4aGNxMTZocHJKamVOQ044dG1jRWw5b0dOUkh5MVdFTGZzVUNEOG9wMjhDUk9GZU05R0NEQlRodzZiMkxUM2dYbnRBSi1ZcU16dEFFV3E5OVZSOE8tVERXeDZLSE1QNzVNSHhpSTZqdzFmV0I1Y3VQQk5fNXA5TkNQQkc3N0VrbGlmdTBCY0lfQXVYY3Z1ekwtNWxBQW4zZU5WN0ZQUFhuMUt2aHJzWHfSAesBQVVfeXFMT3g3RlM5dzhGbk9md0dnZGp6V09DV0RsdW81VHdqYVNNRkpTamMzYVlaejRqU0hzVVZQWi03eU5zUmtNcFNaOUNVSnNwdGpDZjZ3LVMzNmxUek9BbXVXcVgwUlFCX1ZEZVNuc0dvRFpNZEY3d2pJQUlUOVMtdTh1WjhTR3pXZHZWV3o5TVFrcFRPRExlTEVwM0FsbHZfb2JPWjM0dE1wcS1KZnllZnBDM0NiTU1yaHdwcjlnV2dCaGhDcGh6Z0xQOEdLbDNXMGs1YXdBLUhfZVdiYnU0bnZscDBpbkpRbjBlM0VNRQ?oc=5",
-      "published": "Mon, 21 Dec 2026 11:56:14 GMT",
+      "title": "Zee 24 Ghanta. . Subrata Dutta | ভারতীয় ফুটবল ভেন্টিলেশনে চলে গিয়েছে, বিস্ফোরক সুব্রত দত্ত | Zee 24 Ghanta\n\n #zee24ghanta #subratadutta #ifa #indianfootballassociation #interview - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxOVURjMS1oUDBHRGt3X1RSUWdTd3I0VW5fMms3N2xoMWtObzNaR1VTbEkxTllEcnpseDU0aDVobEI1UHBKd1QzZmh0cUY0cXBnR3lpUC1od2M4NHc0ZXBITW55eDBBX1p6RHBuNGs5alMyMXBjbDNjSzcwcDltZHNVXzREUmtBUlhyazEyWHdyRW9MX3dkZHQyMGdTalJZdkt0SXBIdjI2eWhIOGl6dlpydUluSnlDVURWMVFHanktV3NGOUptRmZPUXFrT1puMjhjYXJsRTEyQnpBX0lOdkFXb3JVbzdTRUlzWDN0dzI4eGRzQzV3S3RsLWNiZ25Hdk5NM2VDTmpuNWljMU9ybjdRcks3YjVMMVFLRm5McVZyQWFLQU9HQ0F0bi1pV2xWV3RwM0swVHNNT3ZhYS00azJ5MzJnY2d1VjB3UmExTkEyMDBWSFIzc2dLTVFEX0MtU3o2b2lpM3p3TjRzS1FzbXVXYTFIVTZsWHBReEZOMkZXWGxkTHNrVTFsdkw2MEdGSUZGSnh1R2lFMEhtbjFLY1FoNVVJVFdVaVJ1V2JJeUNvMWhkRUdpa0JVWlZqQWVkV2VYclN1aFVYOXlNN0N2X3dDZEJ1S0J2cnlDUXBUaXp0eW9fZUlBQk90aWxVbEtqam9rUElPdnlSQl9faTZ2VnZQc2d2WUtQYTFBeTM0RUN6akZmN2ZCbTgyMHpwZHBRWXlGVl9tbUlPcXR4N1I1dHhjTmpiVDcwaWpkRzNkNnpTdFZhUjFxQ0RWNDE1QVlKZzdiR0F4NThwaktOM3NBTkZ4MVdrSDgzQ1FMakpzNWFJZ0hvYWxwbk0xZ1JRSTNSN3I5b0ZCQVlqdGpPUENtcVNzS3pXSEVQQWo1NHFHVFJFWkJqS1ZDOXJZZmxTNU5BS29xVzNCM1hNbVhsOHFERXpVNmVxYlg4MmNPeGtDMDdWa2tEYTlTSmdsemw2YllrbDVnd0VxcV9kcGRQNmhyNjVlcG41SFZZOU1HUUE?oc=5",
+      "published": "Tue, 22 Dec 2026 14:58:21 GMT",
+      "source": "Facebook"
+    },
+    {
+      "category": "football",
+      "lang": "bn",
+      "title": "জাতীয় দলে এবার থেকে জায়গা হবে ৩০% বাঙালি ফুটবলারের! পদক্ষেপ রাজ্যের - India Hood Bangla",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0szaVprVjRkekdCZFEzTXFmZXMzRVRQSkJxbDlHUDhiTmpHdnVfWV84RmxpTlY3eGpBWFR2YXpTcG9yNTFici0xRDNZb3hDejhHWW5kNmhrQ09Rd1ZSdWR3dHNHYnhtNjFnNjVKYk1OUHVHT21tcXN5Q1VsamVsenh6R0dlQl9ERHhwQ1F0YWQ4ZEU1b2NZSDhncjdIekFhaWNDM3Vwaw?oc=5",
+      "published": "Tue, 22 Dec 2026 12:01:29 GMT",
+      "source": "India Hood Bangla"
+    },
+    {
+      "category": "football",
+      "lang": "bn",
+      "title": "খেলো ইন্ডিয়া গেমস: ফুটবলে হেরে বাংলা দ্বাদশে - Ei Samay",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEwtbGxod2dac0o4Z1Y1bWt3TWFjVlNrZzY2cmRZT1BPVTF0eWUtUEtsU0hlZDk4Sldzek9hY0dISWlYSUtGaVowY0tad3RGYTAzcExydjhlOWVuRk50cjJOWmxNV2NGZnZpY0RaRVl3WDM0TmYtWVBrX3RHTk0wMnJqakk1a01PR05MdFNibGd5MTlxR0hIeHN3djlxbHFQTzUzSUNadWtoM2NOa0JmR2hEei1VSzR1ek1EUtIBygFBVV95cUxNYjQyOFAzaXc4Q0lxVGFDUXFOaFVCLXNMYWs1NHlST1hhbllMa0FiX1drLWhBVjZySG1JS0FyVU1PajRYVC1ESWd2ZG82MzNneVlzMEdoUWFvVlF0Nzltbm81d2Q4Z0JPUVFUeEFyRmxTNFBVQy0zNF9WdnZIczBURmhueHBiWEFFS3BUMDd1WkZVeTFUUjdKbGJJektPZG05MThoMVBwSFVYS2ItS2haZXYyN29pQXYzVUJvYjJxcHJsanhCdlZ6Uk53?oc=5",
+      "published": "Tue, 22 Dec 2026 06:54:20 GMT",
       "source": "Ei Samay"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "‘টাকা আটকে রেখেছে’ ভারতের বিরুদ্ধে ব্যবস্থা নেওয়ার হুমকি ব্রাজিলের - India Hood",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3BwUW85VjJxRXowemZVYzlQRUg0QlVscTdOZ0VhV1AtMEhXWXBMc3pNWjh2aFhhcmk0NXZhWnotSWRxeEFzaFRkZXk5cTFKbzMyVzk0VHB2Q2ptUDQ2Ri1POTNYSnhYNkI4aXNIVHZ1QVc3OGZud2w4RzdKaUR3VTFBbnZDYndNS3QyR0Zkc2xFbUtrbmdvNU5EUmltNzUyemZFbTZR?oc=5",
-      "published": "Mon, 21 Dec 2026 06:34:14 GMT",
-      "source": "India Hood"
+      "title": "ভারত সফরের আগে চোটের ধাক্কা অস্ট্রেলিয়া শিবিরে, ছিটকে গেলেন দুই স্পিনার - Aaro Ananda",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUw1ZENhalhud3hZenpzZ1pRYUlCUDU3UUpWcGwyLTY4ZWN0Rm1COFl4MFd3NG81R1BUTmwxYTVEY0Fsd0VaTEJYYzhkTjdrQ1NxZEV4MGxVRnhyRjhha2w3bURQMlh6eUVBQ0NMSFhRN1JsLU0wWU1nRGxjYndqNTBfaWNaRmlXYTFfdG02M2dyNHJuUFFuc1c2dmdScUtFNnl0d05YcjVhZnowQi1qRA?oc=5",
+      "published": "Tue, 22 Dec 2026 19:28:23 GMT",
+      "source": "Aaro Ananda"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "All India Football Federation: সর্বভারতীয় ফুটবল ফেডারেশনের সভাপতি পদে ফিরলেন প্রফুল প্যাটেল, এআইএফএফ-এর নতুন এক্সিকিউটিভ কমিটিতে কারা কারা রয়েছেন? - Asianet News Bangla",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRzhSYnZ1ODlUc2JLNjdIUEdWbEFkS29zY2h5dTR0QmctX0xpOUIwVTI2R3dVXzdQa04zZWMxNXNEamx1bFdleVdxS1NmcUE2Z1huRGh5c0VINlhvdHlLRTg5ZFR1am1kUkFvVjNGS3Ezb1V5eVowNUtKakFpZzNpY25leWwyamJMQWV0LTZsdVVuYVhKX2tOTE42OEViLVNOR2JzMDlncTFva1BJamtzODJQLXFWR2VxWHFUMjAtSk1wQ1dOX1hXZnhXWHBPamdlVmFCd3N4S1BTOFBoaTlYbldwRkZTald4ck91dHlMTVdUNGdHTVBFbGZpMFBzbk5W0gGGAkFVX3lxTE1zSEt4ci1UanItdnQxazUyeGQtOXlKUmY2UXVFcDAzRU9MMEsyWFlXa1NBQTJrdHpsd214X01CTjZKbzZ5cEZUaUhmTFh6TVBJU2diMUIyU0Z3N2lRWThXRlI2dlY5N3YyLUhjdHhHVEU3SDBRN2ljalQwNXlVT216NE5lUWFEeVdqdEZCVE81c0VYUlhfV2pvd202QzM0Q3h6aG9PRU5zaUNmRG5aT2dSWU54bHNndkwzMU11czE1YW1mR0ozeFZBWVR3QXV5TVVjVk1wQjdQM0xieUV5VEt5em44TW42UWNFcE9rVENmNS1ySDZtaVBEanBKZ255R244RXJ5NXc?oc=5",
-      "published": "Mon, 21 Dec 2026 05:16:15 GMT",
-      "source": "Asianet News Bangla"
+      "title": "ফুটবল নয়, এবার মেসি আসছেন ৬৪ খোপে! কলকাতা মাতাবেন দাবার মেসি - Sangbad Pratidin",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3hvdk9UQ21xaElyLWlhNC1KSWpibzliTUphbUVFdE1ZR2VjNERueGNaWHlHVTJoZk5KeXhDRnB4alFCcnhHTGRfQXNic0NlQVp4eXRUd1duR2RieS1XNEpGSVowR1Vjdjd6Tnprb29EODFOalVHODBuWlpsYVU1aEw3MWpCbUVnOEtDZUpza0RrWTNUUUFhTFNNQTNteFg2V0lKMndVdnI0dDhXNUotN1NCTm1sV1HSAb8BQVVfeXFMTTZvTTdlb2p2cnZKOU5tYVpIUzlSU040c2haQ1dtNHVyckdfbTd1T25jY3ljSW9obk0tMW1CS1M0WkZnaXU0ay1hNUFDREo1YWhIcGI2QkxqTkpyRWI2Y0Q2SXJJQm5lV0hyRm4xMWNJZnJvMjUtS29mbTVCcDVjZXNYZ1pRT0pNUEVCcGhnUTVadlNDaDVLLWg5cmUyeERiSDVUSV9ZbFh6OXZ6Q09rNGVfclRXMnRhbWtRQTlEV1U?oc=5",
+      "published": "Tue, 22 Dec 2026 11:15:11 GMT",
+      "source": "Sangbad Pratidin"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "Indian Football 2026: সাফল্য-ব্যর্থতার দোলাচলে ভারতীয় ফুটবল, বছরজুড়ে আলোচনায় ৫ ঘটনা - Indian Express Bengali",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZFFVdUl1SGhUd3JJZlVQUkFvZkVNNW41TzNuZ0l3ZDc4bEZXNm1YNzdfeHl6R2hncWMwS1Fpcko3LUM4SU5RMjF6MjlnMHBLRFZNYnB4bHJVdFFHZkpuRWJ0RU1VdmdOVHFlTzkyLTlXV3FIVzA4cFFmQkw5bjFxRDFnNkJoeW9KakNBNlF4ck5GSTFNejYzMEx3Tk4tbzJ5ZDk1NWp0cnRyR3dyVnhTODFpbXh5V2Y2ajRoRFkzMEJ5YmpvQzZqd3o3RdIBywFBVV95cUxOZFFVdUl1SGhUd3JJZlVQUkFvZkVNNW41TzNuZ0l3ZDc4bEZXNm1YNzdfeHl6R2hncWMwS1Fpcko3LUM4SU5RMjF6MjlnMHBLRFZNYnB4bHJVdFFHZkpuRWJ0RU1VdmdOVHFlTzkyLTlXV3FIVzA4cFFmQkw5bjFxRDFnNkJoeW9KakNBNlF4ck5GSTFNejYzMEx3Tk4tbzJ5ZDk1NWp0cnRyR3dyVnhTODFpbXh5V2Y2ajRoRFkzMEJ5YmpvQzZqd3o3RQ?oc=5",
-      "published": "Mon, 21 Dec 2026 06:22:27 GMT",
-      "source": "Indian Express Bengali"
+      "title": "অক্ষরের তোপের পর অভিষেক-ইশানের ব্যাটে জিতল ভারত - দ্য ডেইলি স্টার বাংলা",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YSHlYMVZfTmlpVHZaZ3AtcEdZaXppYl96eU1ENkVSQl9TRGdFUVJuQlhMdC1WZUU2dUtzNmFySWRTcHBBTzVmTWIyYzUzZENVcmFmUzNKWVd4XzRGVk1HcjgxYjNQenlSNWNJ?oc=5",
+      "published": "Tue, 22 Dec 2026 16:48:23 GMT",
+      "source": "দ্য ডেইলি স্টার বাংলা"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "IND vs SL T20: লড়াই এবার কুড়ির ফর্ম্য়াটে, ভারত-শ্রীলঙ্কা প্রথম টি-টোয়েন্টি কবে, কখন, - ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVNrT0VTdWpOcjdaMjQ1TWUwb19Fekt2VUJTWE1GcXFtakRRQW8tY2lSUlNJWkphdXg4ZHAtbGM1MzVmVnFta3g2VVhITFFXM3NveU9XTHowZk1qeFp5emZHYTBPZGllRmlUV3pvS05LVUwwVi12SE1oaTdHZzUzSk5hX2RTZW9aSUVzNzh4TkNybG5RVGc4WDhRRGpyVml0c09yQ3UwcW9MSFdoY01jd1Z1M21XT0JWZkFkUGpHdUh1N2tmdzVsSEdrcXXSAdIBQVVfeXFMTTdRWjBpaFlteVllQVpzSjhsRXN1azlTSjhzUTNzVThFYlE0LW9yc3o3VkZQRG0ycWhyejFhcG9BWDFGdXZKS010VDVpSmZBbXUwbmRlYW8wS3A3M2dnajFWckp5aF9vOFJweWZGaTFhRVR0ZzAzTVd4eVE2SDBmLXFVWU1CaHJjd0FKQi1fTnpTOEdhbHAtVDYtak5xaGxHN0dZSE1zdDBDWmRzNVVSNHAxN2RhZmNFZzlQOTFBOUZXTUFGRDZxZjBOcktvcGE2RVF3?oc=5",
-      "published": "Mon, 21 Dec 2026 16:10:18 GMT",
-      "source": "ABP Ananda"
+      "title": "ভারতের কাছে টাকা পায় ব্রাজিল, বিচার দেবে ফিফার কাছে - প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTVpkTHdNYUotWUFQUjVxT0h1Z0RyWURUMjhxeVlqQjFtNGZLVG9LZ0NuSU9fMXk3Vmg2QkhzWDNJQi01Ul9vSHZyTjNMU1RwNEpadDBZS0VBalBTZWkwd2lURdIBcEFVX3lxTE1HYS1wZFdYRWpiX2xLaUl0dkN6R0g2c0lQZ3hYVlpfU212bVV2N0hxb0Y2d1RBM0hWNmV1MEJleTh3bDR4d1M1am16MG1TdktiY1M1LWN4YXdRdDhkNFlHU014bEd1TEMzVkh1am1SMTQ?oc=5",
+      "published": "Tue, 22 Dec 2026 06:33:27 GMT",
+      "source": "প্রথম আলো"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "ব্রাজিল-উরুগুয়ের ম্যাচ আয়োজন করে প্রায় ৫২ কোটি রুপি দেনায় ভারতীয় ফুটবল - CZN24",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44THFybnVZbmFfY3VUQWI4NlE3V0V0eWVuQlZ0NWtidS1YMEkwQ0pDNnRDNFVtNUJvLVBnaVJMbmQ4OVVPWWRrTk96dHBSRV9JT09FQVByTHhmbW8yOVo4?oc=5",
-      "published": "Mon, 21 Dec 2026 14:28:39 GMT",
-      "source": "CZN24"
+      "title": "যাদবপুরে সকালে গীতাপাঠ, বিকেলে ফুটবল টুর্নামেন্ট ‘বিবেকানন্দ কাপ’! ক্যাম্পাসে ভিন্ন আবহ - News18 Bengali",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHpkNm04SFBjaTY3N2FKYmJoSGtiTXV5S0pqa1lUNlBldDBrOVdVWU94czFTVGZWUURjeVhXR01zWmFQNzBaRjJnX2tackdBVUhkWHo4SklxTVR0R2xyNEhDVUN0VWVFdExVOU1wUTlYVUxCczFGQ2ZRdktGcWJXQ05IaUdpQU9SaVBkSzlBRkk3T3loV0sxajRzMkZRUGk1Vnh5cTl2cHNOYWJfYW5nWDBGaWFSN1VTekw0dmNUTzlVWGR5cWNv?oc=5",
+      "published": "Tue, 22 Dec 2026 12:59:00 GMT",
+      "source": "News18 Bengali"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "রুগ্‌ণ কোষাগার, মেনে নিলেন প্যাটেল! জানালেন, তিনি প্রবাসীদের স্পোর্টস পাসপোর্টের পক্ষে - TheWall",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXYxaXdiSGNzdUUwVU5UdlJRMjhPcE5Cb1M2ZkNDUEUzazVnX2RJVkFLNWVWYmFfOUJyLXJnTUJJV3N6blc3ZlRDWC1LWE1tZ2ZfdEF1V3VwZXpNNm5EYXJFV042MnZyQ01QT3BjWGZPOVlTLUhneWVXeXlDbjg2Y1p2MngwSFdEdks1RzFXLXlSOVJvd2xKaEdoS1EybnVRREhVRTBhbDhyQ3BOR25r0gG0AUFVX3lxTE0tNVlmQzZnM3VQWmxZWlBjOU9ZTVZXVzRnRUJZdlV2eE9GckNzbVVzaVJBMUdIZmhxTldtZW5iWnQwYTJIcThoTDlQZXpIcms5elN4aHZIV1I0U0dMVUhiYTRqU0Flb2NvMU1sMHdrbEFsSHczUUFqZHdEQ1Z4YXhmYjhKTDlVaFZlWGhheW5OMnQxY3p5RFhEVEFDQm1VX01TcHNqeWxzdjVvWkVGQS0tVml1Tg?oc=5",
-      "published": "Mon, 21 Dec 2026 05:58:26 GMT",
-      "source": "TheWall"
+      "title": "ভারতের কাছে পাওনা আদায়ে ফিফার দ্বারস্থ হচ্ছে ব্রাজিল - Somoy News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02TEJNSHYxUGRBSmVLQ1pfbmZXQUNZU2JRQmJLTjRVZDhzeC1TWVlIQVZMNy0yUGdDekg0UU9GYjVqSnJVaVdLQWJ3RHZiTF9FeUVseUw4T19VQTJDV0E?oc=5",
+      "published": "Tue, 22 Dec 2026 13:07:33 GMT",
+      "source": "Somoy News"
     },
     {
       "category": "football",
       "lang": "bn",
-      "title": "IND vs ZIM Tickets: ‘অসুবিধা আউট, সুবিধা ইন…’, ইডেনের ম্যাচ নিয়ে বড় বার্তা দিলেন... - TV9 Bangla",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONzRMaEtBTkhKd1BzRE0xT1hPWWE2bkhGRm9uRzVPVWM5THN3dFl3ZEp4cW5IOXhLZ2YzQjNTdkpJUnZ1Vm9wRWp0YkVTMDMyYUJvNXpNdF9YdzJfYnRMNXJiM1JKZTM2LVVPS1JVUHgyZGFMRE1aekxqckhPbVU2ZUptUkx6Y3dvVFdIRG1CVFVhWWNWLU5oR2RQMHVXVVl4V2JCOGQySmxWQ2hsakJHei03RHFvWGp1bmhEMDhfZ0JxXzFodURYQ3MxUVg5UEJ6MGM1N9IB2gFBVV95cUxPYmRxX2x2WFdRck9XbTBaSHp3YzBzQVQ2TDZKeU5PeEN0N2NjbFo3MnRnaTNYU1RKVUUwbnptelc4Y3lqY1JsbUd1WER4OEFYV095S1duUmVVMU4ybmJhb2RRZUNsTjA3X1EzYm92VFBBV2dtOVc4b0tWVFBiYS1tTUZEZkl0VlhpY21NU2JzaExKWGFsZjVWaG5MMHBEWW9VczM1NEc1NkNuYWNyODBJVEVfNkQxRi1fOWZZWkJTMjFoa1JpaHlwTl8ySnNXbE9ZQjZVazY0VG1DZw?oc=5",
-      "published": "Mon, 21 Dec 2026 14:00:42 GMT",
-      "source": "TV9 Bangla"
+      "title": "রাগবি ইন্ডিয়ার নতুন সভাপতি নির্বাচিত প্রাক্তন অধিনায়ক নাসের হুসেন - JagaranTripura.Com",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOUJOYWR5WXZORXFQd0VCbmhqT0RUSFNqdUtmZ3U5S1VDODlyMmNFTTQ0QW9EN1JQZXFyc3lWeGNZdlU2T0xNM0lwekFBdG5jUzE2aVRmUGhpLThLYS00bk1XWC0tc0V5SVpMLVdYVGw1MFZ2N3RoWWx4SGN2Y3diOEhzdG1lNjRQUWhvOXFzdVRKb0x4eDc3Z0J4T21PYjdNaUNhZlR4dXlOazg2S0ozTUNWX0ZQMjI1aG40cGpLbGRhZWk5eWZGVXVRbnhtWVdXR09MZm10ZWl3TExnOVNDSUZPMWxUeDE4ZnljZ0JRUlVDUHY1R2Y4QTBJaUY0cUFyVWFYdzhoNUhLWU1iaTczOF9MQThPeS14Nm1PTjdVSTd6TXNraElMYURNdzBFd2c5SHdqTGxiQWRqMko3V05hRFNjb2FQOGtlZHVyWHpLd0I?oc=5",
+      "published": "Tue, 22 Dec 2026 09:16:28 GMT",
+      "source": "JagaranTripura.Com"
     },
     {
       "category": "news",
       "lang": "en",
-      "title": "India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5",
-      "published": "Mon, 21 Dec 2026 19:01:44 GMT",
+      "title": "India’s coal mine disaster: Families clash with government over delays - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5",
+      "published": "Tue, 22 Dec 2026 16:04:55 GMT",
+      "source": "Al Jazeera"
+    },
+    {
+      "category": "news",
+      "lang": "en",
+      "title": "India formally hands over BRICS chairship to China for 2027 - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2lYRGZ0bk5MaTdYc3I3VmliNGcwWWpQaVRNT1BSckNSVW9jQjliOTl0dUdOc2hUSU9lOEltVDUzUmlNdG5LdEJhZXk5YmVEbDFQSXQ5b3lCdi16d0d2QjNya1c4bUE3MTA0RFdLb0dvdndaYkxLRnNVeFpBbWtIc0w3OEpBYktNOVFNNDZuWkxzRzdTRzFQc2VoWE5PVTlBNHhjY1VZUHY?oc=5",
+      "published": "Tue, 22 Dec 2026 12:34:45 GMT",
       "source": "News On AIR"
     },
     {
       "category": "news",
       "lang": "en",
-      "title": "India news: Opposition demands debate on SIR in Parliament - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOW9JY0tFZmw4QVpZSFRWRnptRk9MNEZRQXI5b3FLTTB5dmhuZ3pkem5qRWFRbktEbE1UY2JaQWJlbHRmMUxpZEo1X2dEZW5IcDQtWGJrZm5ubmFPUVplaGM2azlTNENDS0I3Z3R2VWt5YkliT1htSVVZTm9vOXlUNjJNRUxzVUVWNldma2tJcVEtblpPbXEzeA?oc=5",
-      "published": "Mon, 21 Dec 2026 12:43:36 GMT",
+      "title": "India news: New orders bar foreigners from joining protests - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzUwak9xcHNPcE9OZXJtcXdXdmFnb0Y4bDZocGdWQ21OeXVtbHhucEdNc2xjX2tzcFNFZzdNUHRjMzNxV3huNmdSc2hLTS1IUmpsZkpGckRmLVNVMV9qM2wtM0tvenYwTHlvU1hBOGNFbmRONlhUNU1Ba040SVhXbEpwX2NLODdpQ21yRVZsclRRbWNRR1J2eFdR?oc=5",
+      "published": "Tue, 22 Dec 2026 10:42:26 GMT",
       "source": "DW.com"
     },
     {
       "category": "news",
       "lang": "en",
-      "title": "India’s PFAS industry expands unchecked - Ecotextile News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2M2TzRTYjdiemI1REY1Q2VPYmJBWTNtb044UjdZVHZRSTlRX292emhNX2M0aTNzR0lFS2ZuTy1CckhTdGlMdnZTMFAzamNFZ3FJSlQzV3NlSGFpRnVzU0VGcUlBUVJ4ZHRlRld6TEV5X2FaUmw5SmFSSGZxd0xFU08zQVEtbW55UWNBcUVEajR0MVFjNWI3MUc2QmVkQQ?oc=5",
-      "published": "Mon, 21 Dec 2026 12:00:14 GMT",
-      "source": "Ecotextile News"
-    },
-    {
-      "category": "news",
-      "lang": "en",
-      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDc4QjNhNTAtN05VOWtVbGpBajYxVWlZR3NadFk0US1HcmlOeWwyQU94aU9aSzNaY1Z4N0xLNi0zbURWcXhiQUZQamxfNkZnbTZhaXNjWEVMY0d5ajVRWFRpejdjb3BqR0RueDQzTTl0LUpyY2VTNTh4SHVQY0tZRmEtc25GQWpUY1ZSMTZOdmpTVDZXNFV1bG9iVHphVlR0dlpEZFJMSUJ4QWszbGE0U0F0TkJTbGxH0gG-AUFVX3lxTE5jTjRMRTJPUVFMWUdYQl8wVWdsVlhsR2NTYm40X1c3VlRjV0xQeDBRSEF6eHNCLXJPWlc3Zk1NY0Zkem4tOVZlMmdfam5lUkxlYjdGOFhrV2FUNFk3aDJlcHFVdlJBb0l1cWRuTDFBUy1RQU4wWHhhRG9XejM4aE1MUmF2Ql8yVHpmc3c0Y3R2N2pFbzVfa2QxNk5hUUR6dzFQMlhGRlJYVkJWSEVHSmRFaFdEZmd4Zi1NOHBxeGc?oc=5",
-      "published": "Mon, 21 Dec 2026 13:48:06 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "news",
-      "lang": "en",
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "published": "Mon, 21 Dec 2026 17:52:00 GMT",
+      "title": "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjR6MWtLUlVLc2lINU5rMWJkWVFRV0JWTXBhN2xDWE1rWnZETHVmZjNldDlyMjBkWDkxVndXQUpkcjl4N25ORHdSZEZ6TnJPRnFOWkRzdGwzZkEyeWpyUVFramIwbEVMRVlscWdIbmVnME1XMEw2TVcyTFNvQ2o5U2hOSFNtb3VTdXdoRW9JbnNhLWVLLWVkLUdXeElvYXdxenJvZW5ibTBRQjZKNGlDbVZEMlNPdm50TkNxN09WSWhDZ9IBygFBVV95cUxQakdkQUVVZmVraG5RbVNtY0VrcUx4djAzYWxXaGhpRjdCNy1tbjh2VE92TUNmSF9GZWN2OGJhNlZsN0RWMTlRQ2drbzJZTUp4dktnejZ3eTJEMkY0bnFOYlprdGRHM0U0M24xYmdxR2xHRUhwMlRfZWQyUl9sODY5T1l6TmZCekk0YkRYT3pSVWhlQlh3TzFMcERNWE13TkNBdGYwT1JIei12M0daYjVPODk1cTB3dU9ldGtTUEE5QzQtZVdfWW13b0hn?oc=5",
+      "published": "Tue, 22 Dec 2026 17:47:20 GMT",
       "source": "NDTV"
     },
     {
       "category": "news",
       "lang": "en",
-      "title": "India’s Next Growth Story Will Be Written Beyond The Metros - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXNpNjdTYng5U0lmUm15Mm5wM1hva2d3ekRCNC1Hc2o2Q05ZWEZtcFprYlpZbmRWTFdON3RsUVpBZXhYbXh0dmlqN2tPVm1oZTNSX0FCa0RPRGRacDlWS05vZGtGd2h6Y3IySHhOZFBwZWpvbVdYQUFDM2ZpUjFJZlhZY2pSblBpUFdIdzB4Vm9NRnNZSk52b25xYmM0aEZwMHhqaVZDNHdISElFeHptMGhFb18wWkU?oc=5",
-      "published": "Mon, 21 Dec 2026 19:37:54 GMT",
-      "source": "TradingView"
+      "title": "India bans foreigners and OCI holders from participating in anti-government protests - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFczFVQ3VsTk92V0s3TVBRS2t4dUstQ1dxd2hST0MxTC1TMnB0NlZjNVJYRmRpMHJwZ2h2dW9TMmFrMExJeVIxam1BYUFFQnpzVVV6dVN6LVhUTEk?oc=5",
+      "published": "Tue, 22 Dec 2026 07:46:08 GMT",
+      "source": "BBC"
     },
     {
       "category": "news",
       "lang": "en",
       "title": "NEWS RECEIVED FROM DPR UT CHANDIGARH - :: India News Calling ::",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUlLcDZnZHFfYVZGQjlvTTJJb3dCS2ZEN0dkN3BWUEpTRlBuMm53M2pCWWRCSWZoTXdVRHFINDVIWHFlRFdpckpodlpjaVI0VzhCMjU1V2NfVkVmZTY4dUlpTHVCLVRhczZSTDJKLVdYSEhMeUVyR3QtdXVxSGxYRzE5RHRGTGJJTml3dHZWWQ?oc=5",
-      "published": "Mon, 21 Dec 2026 14:38:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHRFdlI5X1VNYjcwV21jY250YVY1ck1GNnlBR1JRUktzNGRqeXRoTUMyU0ZxUnJ2RlhYeEo4WENhaDNJczdGMFZjQUk4VnJ3UktYZTVzV0VUb0pRd0F0ZlF5WHBIX0VXRExHaUV6Rl9vcUZWOTZ3Q2o0cmNuN190aHhqc1J1UDE2cldTWGlhMG9YTnRzWDRNUjhSTFo?oc=5",
+      "published": "Tue, 22 Dec 2026 14:22:38 GMT",
       "source": ":: India News Calling ::"
     },
     {
       "category": "news",
       "lang": "en",
-      "title": "School assembly headlines for December 22: Read the latest updates across India, world, business and sport - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNXYjhqTkthc21ncHdXMHV3S25yUDFiVkNodnJYWGpBeERvUVhSaWVsaV9PUFVoOVcxT21INW1LcFVJbmtrNG5EN1FocEhEaGcyR3RrVU10cmREd1JILTRlWW1UOGVKUUF4ZFdNTXlWM3M3ZThNMDFvSHFwNjc4Q1o4S2JidEZpT3FfajEtd25oYlBfNHhpTjV6UVc2bncxVWNQUmh3eGdsTGhSVmc0MWgwZzloQ3VLSVhLUkE3TUNRWGRWeXdTdmRMbG5rbmt3b2h5bENaZnFBX0lSekp6WWZCZTVnVHBPbmxTTkRyRlpVdFB6Z0JlTk43M3lfRGtKTDBVeE1R0gGLAkFVX3lxTE13YjBZbmlyZ3NINzVJdGt3blBrVVVib3RGQjVobnVwUGhKTnplN3JKMGZfQTFzajRMV2NuaUthRGZnQ09uYmRPVzN1WUd6UzZuYVNfSDM3OFdsM3RQS2RrVmx2OU9qM1pmSzFCSHBhczhXcUNacENXZ3J6cTlfa1VRTGlvRkVfWnY5NlBKdG5XSi1CNHRfa2FyN3BMN1NWUmx6VmkyRlJwUGJhRVBLTFR5dllIanhEZVZoaV9zRDFBd2xpZHNpLXZMeHNpbzRRVjFNVVNJZlpBUEprOUJOT250SkIyN2ZkSE9hTTczOElxVUZ3QXVFT3F1Y2NjNmVLUS1PenRzbVctQ2hTYw?oc=5",
-      "published": "Mon, 21 Dec 2026 14:00:16 GMT",
-      "source": "The Economic Times"
-    },
-    {
-      "category": "news",
-      "lang": "en",
-      "title": "India Pauses Home Solar Subsidy Sign-Ups at 10 Million - ESG News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54eDdIRExvUklQQk9ISTNjb1ZJZUdTWjdTVjl3MXFQbEpsNmhkSWVhTHRycVE2VDc2LTVwd09Qd1BqTXJmLV9aZzRKUEw5aE1vUkhHTG1MZFFGYzVyeE02SW43VFFBNlB0RnlzUmZ6c1RJaTU0MHg5UTdobFVHYmM?oc=5",
-      "published": "Mon, 21 Dec 2026 04:43:06 GMT",
-      "source": "ESG News"
-    },
-    {
-      "category": "news",
-      "lang": "en",
-      "title": "India launches first International Commercial flight powered with indigenous Sustainable Aviation Fuel - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUJ5SllRRUJ0Z3hneVFFZGNxZ1c1My0tei13TV9oamFCbHJnN1dPN2lDaldCa0RCU3N4S2pNc0hzNFlpcWhtZTJBQmdDMzlPNHUtUWZyVE1JMTVpODdMR29tR3pnQ1JCOW12N1d5M3U3Q1V5eFZDaUVtdTVQZ3NNOWlkd210MTI1VjJHdEhaSjRSYVQ4SzRFV0FrNFR5WnMyemxldDgwdUJfOUFoamxOaVFkRk1ubmk2NXZWTjRZdFM2MFg4aTFJ?oc=5",
-      "published": "Mon, 21 Dec 2026 12:59:44 GMT",
-      "source": "News On AIR"
-    },
-    {
-      "category": "cricket",
-      "lang": "en",
-      "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHB3RkpDM3U5S3JLc2w2NmxhX3ZYcmRGWW5vdzM5Yi1TS1VRdFVLSnAwdlZxYWR0UGs5TlJqa0xJMHRhaHlUcnUxbFVMM0EzMUJ0dzlSNElya21RZ2xsNEppWEdTdWdTampGVlhRblB1TVhCYWM1aUN6RFNiTDdtb2QwV1pzUXFOQ2dmdU16c0xiTXJRVVM1UTMwbkxucWN0eHZlbEV5a2VMUEU0TS02VVZR0gG3AUFVX3lxTE9mR1JBYWx1Qlo4ZGtlTjlsdzJWSTJacnpIM1U2VE5ZSDNsWU5IdTc2akN0QURPRTg5Z1R0OU1aY0VucHhHUV9adVNrZnRuQmRiVnZyTnp2Ui1NZ2RKN2xHM3QtVzM2c1Q5VXFKLU1XVUlBSjZuS2ZmemF1N0d6YzFUZmd2YWNVT1RxOWxCZmJIemNWcjEtM3hia2pDY0pRRGhsaTdFSVljRkIxSXdjcXF0NkE2VTgzQQ?oc=5",
-      "published": "Mon, 21 Dec 2026 12:52:50 GMT",
+      "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5",
+      "published": "Tue, 22 Dec 2026 12:15:56 GMT",
       "source": "Al Jazeera"
     },
     {
-      "category": "cricket",
+      "category": "news",
       "lang": "en",
-      "title": "India Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04dTFnM2UxeUg4eUJBQV9naDJDZWdSYmRMOERPdDIxYVhRQ2ExWE52TnhDN1NaNkxxaHVkaHlkWFZtLVFzcEdETzBHTk1zVDNDVFRoQXppQVJuTlhJV3pCYw?oc=5",
-      "published": "Mon, 21 Dec 2026 15:45:14 GMT",
-      "source": "Cricbuzz"
+      "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEkteF95cW04d1hTMkg0RGg0Y2p0bXNOaUU2Z2k3a0R3ZGh0aGt1akhueGZDbTBBZkNXR01qNmc3eXZleDBLTTg5TEQzbmlyZ0tlS0VtYXQ5VDNvdnlnc1U3dDZUYVhwUGItdDdVLU9pX24td1R1RWtlOVZNUXd6aUxBWXZRbmliY2RxQVVaUTkxRWdkdzJud3lXb3p1dWo0d25oYk51SWg0MjR3TGfSAbYBQVVfeXFMTVFrQ1BEOF9ZNlBVYmtNZzlKTnZaQjBxa285Q0VJTWdpUHl3aHJvb0NlTjU0R0dhSzZMWm5oSlZwTVJzQWVTd1BDNTVhVWZFc2lTRXpCbDh0UFVHR2IwYWs4WktnS1F4UkY4T2s4SnRabk1FU3RjV0dJQU1vTTRBS2pBZ1BHTUpDNl9MZkhfaGxuUlhmcUluV1F5S3gxV1Rkb2gwenVObEl1QmFYcFk4QkxqcEpwUVE?oc=5",
+      "published": "Tue, 22 Dec 2026 13:12:36 GMT",
+      "source": "NDTV"
+    },
+    {
+      "category": "news",
+      "lang": "en",
+      "title": "India Well-Positioned to Sustain Growth Amid Global Uncertainty: Sanjeev Sanyal - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjhnNkY2eHRzcFJ2S0hROGFlMGFXUGhyZzFIcHdBeHkxUGtUTGhOQ0t6WTdqX2d5MFhpNE85OVg0Sk5FWVlVLWE2M2FmRzc1b0lKelNyQjFNOEozU2QtdWpJb0VGT3RNN1FkZk9mMmJubzRnd05RNF91czJYQ2NGandZdEpsLTlpWkluQ0g3MnU5WWJ3TEF3QV8wLWVJVkRyTzdMalkyRQ?oc=5",
+      "published": "Tue, 22 Dec 2026 15:57:52 GMT",
+      "source": "News On AIR"
+    },
+    {
+      "category": "news",
+      "lang": "en",
+      "title": "Today News Headlines for School Assembly, December 23, 2026: India vs Sri Lanka 1st T20I today, SpaceX launches world’s heaviest rocket - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTUyVXJPYjVjLVY2eHEyU1JrYUN6R2FzSEUzNEx3a2VKVEJWWVhKMTRzU0JaWlB4WXgtLWJuMmVSMHNNSHRwUVk5d0MxazNQcDktaDBtRWdaTnpSTENXT2VSa1hqaTlSWUl5ZFZ5MzBHeVk4dXhEajZGMHVLdTJWcUcxOXc5TmU3NjRQaTJrWHRnREFZMlBwdXZOWlRsN2I2NUVVQ3piWHVmODJjUHVyadIBtwFBVV95cUxOTTlhcjZ4QjdkcFk0RGZtd0g1b3k4VUhtMVVjQkRDbC1aR2hOVTlOM2ktUHdJZFRTR1FiQUo0SmJET085MTVOUDFOcUthLTJTTVEycnZXSTVnSDV5NUMwMWhGVUNUaFk4Rk44QVVOVmhTc1JrMWVoSGFWbDdLLWVxS2tuUXRtY2pkd0JvQW5sSmNpRlR5ODl3RFE5eWdXRVFXR0RrV2JyY2VreWJZcm9EbTlMQVVMQ3c?oc=5",
+      "published": "Tue, 22 Dec 2026 11:40:13 GMT",
+      "source": "The Indian Express"
     },
     {
       "category": "cricket",
       "lang": "en",
       "title": "Cricket match squads | JPN vs IND, One-off T20I, India tour of Japan, 2026 - Cricbuzz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnN3ak1wbDJNNGdWMnI3ZG41LVQ4YW84MUdibUxId3B5TXVRM0w4MTlEbjhodHc2SnZLM0k0YXY3UlgwbE9aTzVJRVMzXzZnTmhqenppV2pmWExpNXlPRUI1TG0zUjZJQWVxU1dzUkl1MUNCWE9mMHZmc1dfcU0tS2NTcWdjSlc2b24zckVFN3pnUzBNNENwQVVkbzdMd0dwZGxJ?oc=5",
-      "published": "Mon, 21 Dec 2026 17:10:51 GMT",
+      "published": "Tue, 22 Dec 2026 17:09:40 GMT",
       "source": "Cricbuzz"
     },
     {
       "category": "cricket",
       "lang": "en",
-      "title": "Men’s Cricket: India to face Sri Lanka in decider ODI at Ahmedabad - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2ZxTUx5ZUExZjViQXR1UTZpNm9rNF9lejE3c2FQZjJZd2pjdW5KYThYMlZOdmlhNFdwVm5EcDk1alpCdDVmZk1qekd0VURlWTBMZmVGdXZUaVdGLWV3TlpmLWluR2dFUnJkMC1jeWk1aWdNU2RfTXhwQTNXZXBoOTJxNmZ3cFNlZXl3UTRScnFHR2Vr?oc=5",
-      "published": "Mon, 21 Dec 2026 18:45:46 GMT",
-      "source": "News On AIR"
+      "title": "India A Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUkl6UEQ4R1lGV1pGanR4dlBOcjh2b0QxRXc2N0t5dlFSbWFtY1E4RktLS0R4dWJ3OElKSDF2aXNyX3FkOTR6ZFJJaDlTT2h4WTlBcXhGRkY4XzBiNEliblhsLVJTLWtN?oc=5",
+      "published": "Tue, 22 Dec 2026 13:03:13 GMT",
+      "source": "Cricbuzz"
+    },
+    {
+      "category": "cricket",
+      "lang": "en",
+      "title": "Live Cricket Match Predictions & Win Probability - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DRzJfUEZLM2g4SFMxdmpaQ0VDOWJmZ2lHMEgwNzZOeWhhbUVqU3dFR3hCSkR3QWhaX29kcHdYWjZUVUZIaEFRVHY5ZE1SNUhHQmo4MWZYRFg0eFNZRDBlbngzVjNaQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 15:57:23 GMT",
+      "source": "Cricbuzz"
     },
     {
       "category": "cricket",
       "lang": "en",
       "title": "PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5",
-      "published": "Mon, 21 Dec 2026 18:10:03 GMT",
+      "published": "Tue, 22 Dec 2026 15:59:30 GMT",
+      "source": "Cricbuzz"
+    },
+    {
+      "category": "cricket",
+      "lang": "en",
+      "title": "India Women U19 Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdktUV2NnVGhULWp2TjJwT0dXRUc3RjdUcWtUQ0htMDhLSU1abUM2R3BQM2NjWGF0bnY3XzBRbUMxc3l3dHlTNW91dUcyRjBHX1lkd0Jnc29PbzREeGlQVFVya3pMbl9vbmdfSldGRHBCS1phT1E?oc=5",
+      "published": "Tue, 22 Dec 2026 08:13:53 GMT",
       "source": "Cricbuzz"
     },
     {
@@ -286,120 +366,120 @@
       "lang": "en",
       "title": "Men's U23 State A Trophy T20 Matches - BCCI",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdmgyeDhLZEJieGZFZkZjVHFHaEdxNXRXV1FLcDJ5MXVWUDNnN1JJOHJtZHgyVWhOME5qb1ZrOFoxRm9WUXNXaUVBT0kyRGxDeHg3cGg1WTZxVVZCbXlVTWxlb1ZXaTRTUHJSbFMxT1VpcmJ0YVV2M3FnLU1RZ1hTV3YyX09XblVLUE5NMXNmeUptMGx5d3A4aWNtUnR2MkVkdGpGS2t1b1F4TGdhRnAzODlR?oc=5",
-      "published": "Mon, 21 Dec 2026 19:04:30 GMT",
+      "published": "Tue, 22 Dec 2026 16:00:00 GMT",
       "source": "BCCI"
     },
     {
       "category": "cricket",
       "lang": "en",
-      "title": "India Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPN1d0clU0YkJDNV8zVS1LQ1prbUpiTEFqTGtVMTJMSVYzRTdQY0ozcHozLUx4QVFtY0g4UklRSmltODVvRzF6WmxVNWlnQ1RBajhhcFhlTmZaaElCYVE?oc=5",
-      "published": "Mon, 21 Dec 2026 15:42:15 GMT",
-      "source": "Cricbuzz"
-    },
-    {
-      "category": "cricket",
-      "lang": "en",
-      "title": "India vs Sri Lanka T20 2026: Know series schedule, where to watch IND vs SL live streaming and telecast - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1lCVTI3MkdFNjBmc0t4SlBvblVJSWNvcnhuY0N0QlV6M2tjSjlQTzlVbnprdzVweFR1WGtncXhydzRrejJ1Rm5JeGFieVYxS0lmTHRaYXktd1g4MXRxcWxIeG83NUNJbzNidEktOGJkeDh5d1BwRzhDWFA3UVlJVHZvNDZ6SDJmQTZFaVNBbmY5Rkd4dkcwY01WYjJNcXZoVUNhQkhMcXVEbFU?oc=5",
-      "published": "Mon, 21 Dec 2026 08:02:00 GMT",
+      "title": "IND vs SL T20 2026: Abhishek Sharma-led top order fires India past Sri Lanka after Axar Patel’s four-fer - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZG9BRGw2NjIyLXczVG9GR3dzTlVzLXVvd190cnFPTW9oeFFMamRfYkN4VGVEU0pHVW45NEFyZjZ4alBTaE1jbE45SVJQczNwWGtZaFhpYzRqMVFoYW54djNnQUFhTEZobkZLUmZhOHJhXzFjVWtWQ1ZycmV6MzBnOWx5NmpRVGhxd19MWkMyQWFxRDZ5?oc=5",
+      "published": "Tue, 22 Dec 2026 16:58:00 GMT",
       "source": "Olympics"
     },
     {
       "category": "cricket",
       "lang": "en",
-      "title": "Asian Games 2026: Team India enters men’s cricket semis after Afghanistan match washout - DD News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnRNNHBlNjFFRzZPQzR6WXBSbXZSc3NpTTJnQ3Q3d3Vtc3pqSWFkWnVCTmZiQU4tQTI4bl9aTWpqYVR0emljX2VzQ0lEVWRJXzZCVW9BcTdKQnk1LUJVcy11SFNtbGsyVzV1MDlKUEJSLXJaa1NRREpncGQxajlicTFPTXh3VE9xU1dmbnB5WkZGNTNseU9UeFBzSGJhcDZnWXFGaFR1U01fRTZtX09QSg?oc=5",
-      "published": "Mon, 21 Dec 2026 15:35:50 GMT",
-      "source": "DD News"
+      "title": "Most Searched Personalities Of 2026 In India: Cricket Stars Dominate Google's List - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTTcxRk5uT0V5LW93dEQ5ekU5N3lIVms3ZkVkWnFiMXpDZGZWZm9pQmlZUkljVndpNGp1Q3drV2llRnFZT1NndUZyTjFDQ2xNRE93VzBaR1hYX2pxZlBkeDhtdE45d1NYOXo3cnlLV3NiXzFreU9kUGtKbTdlSGU4R1ZSLWJuMTRUNFU0OVZjMHVWX25QT0VoYmQwRmQxU0x5NjFlUTJreG9rMnc1VlNWU2RKcUU4R05iMlHSAcIBQVVfeXFMTlJrVzIxdUlreFpZNlpoY1FIY3FDb0cyeEYzbm5FSWhRbUstNGVZM1V2UlVzckI2NmFJVkx0eGkzS2ZxeUdraWpuNDA5bkV2QUlTWWNWZU85NnpUbTVyZlNnakZXYVptYWhERjZRRUZsTUhubEgwenhFWTJ0aTZrVm0yRWJRMVNLdkt0eG1lV0JtUFZtUnE4cmhVM1k5Uk00dG5TalZUbXJZMS1LaTRWVWxpcGdKNVRzYnAzOTh3b001aFE?oc=5",
+      "published": "Tue, 22 Dec 2026 16:33:30 GMT",
+      "source": "NDTV"
     },
     {
       "category": "cricket",
       "lang": "en",
-      "title": "India A tour of Nepal, 2026 (Postponed) schedule, live scores and results - Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVJZbjItcU91RndFd0gzZVF4VEJCT3Z0WUJXbkJ2SzZ0eVF4cEZmV29UaGpjN2diOXlRSnhTT25uby1MYnlqYmpDQkV6SmpTQWNUcDhRQTdjSUlRLW9zM253emZ2YXh3TDdfX3F3cmhEN1lnVWdQcmlxSEg3UjZrT0pUMHRHU2paM2pOMXp2OU95aUVv?oc=5",
-      "published": "Mon, 21 Dec 2026 16:30:28 GMT",
+      "title": "India Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zNl9VSnFTUDJHd01ZRjE2YkpzNm94YXQ1UVNmVUhnemc2ajZIOE1FbVBsbUVJdXZCMGViV0VFc3p0MXBxUW5nTFpUUldrUWV6NDQ4QUlyaTRSaHBwd2prWDNrYW1KZw?oc=5",
+      "published": "Tue, 22 Dec 2026 07:35:35 GMT",
       "source": "Cricbuzz"
     },
     {
-      "category": "football",
+      "category": "cricket",
       "lang": "en",
-      "title": "Dev’s Digest: Indian football chief Praful Patel 'fully supports' British players wanting to play for India - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU2FkRUJtR2R5RDc1TnF5dTloTEIwaGpkYXZ5MlUtWkVidGl2cUFQZXlCQkNrTkFWZUNZMjc0QW9pMEZQQzFCY0lpV0p5U0QyQ0lOQy03VXhmSWZGaGR5LWhPRV9HbXFHUDVGVVRHQXBEWVpJa2VONndHNEJhaHlhdDMyVGlBT1lYRkFsQ1FhMk10M0lnSkNmc3FFVU5kbjJydk1tZ0hXaHJhZlY2djlpZF9lZ19DYl91R2s5dkxTTzhZWDMxSG5QZTE1azVRVHFuSGpPbHZ5Z3RtbkR1STU2emJxUmt1MENW?oc=5",
-      "published": "Mon, 21 Dec 2026 18:51:42 GMT",
-      "source": "Sky Sports"
+      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGR5RWlKRS1reUVzbVBpTmwwdG0yT1YwMlF5bUUtTlE2UzZMeXk0WjhjQUtTeUd4dWxvZnI2dkRJTmdnbGIzaVAwdG9vTzQ3NFJQNHpJMEJaazROamVTZC1CTW95d0pWRVZNS3JlY3djQWQycVdMS29iT1YteUNudGNzZXB0UnNZdWpIbkRXNHNsa3BwbnhZRG1jWjl5UF8wOUNIMTlXY2xEOTFWQ0dnMjZNZVV1SEFE0gG-AUFVX3lxTFBRZC1ydXF2YndkTnJWTmhZbloxZ201S19ocDNRcXdTZ0hFMUp0aElZQ2FaXzU5bG9jVXA2bkQ2RmFwZnNmamhDRFcyTEF0SXJmZDNVVkoyaGZqeFNqNlpIaV9ibEVtMGpZSGFhQVVwS3NGY0JGTHVnR0VWQm5lUzBIaHZDUEI2V21UVjRXV1FFb3piVE5Md2p4SzZWYUhfamYtWGhwcVdYN0ZpMDBXek1XN1N3c1hVNng3LUdrWXc?oc=5",
+      "published": "Tue, 22 Dec 2026 17:38:38 GMT",
+      "source": "Al Jazeera"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time - ESPN India",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUo1UDVFdjMxelVsNmg5N29QWktzTFZqT0FDMGxUSGlDV0tDNkN6M1hRNFpwYWE5ZGNwY1E4d2k1TmlTYXVnMTRXbUIyb25UYUtzNVVtUG5paXFEUGktdFhaOF9SOUlrY1dWSTJOSnpGOEtOX0VTUUZZbFNOZWp3Q3NXZm5lYkdzYXdjaTZVWHBYcndzQUozQVFDZU4?oc=5",
-      "published": "Mon, 21 Dec 2026 18:07:04 GMT",
-      "source": "ESPN India"
+      "title": "AIFF’s unpaid bills mount to ₹51.8 cr; How much the Indian football federation owes to Brazil, Uruguay associations? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQclZZWU91eGc5MVg0WGdSaXVDNGhFU0hmanVBQ1dvaTNVMmRfbFVGWnVRWmdCU1Y3dmphckNxOU11NXRXQjFaX19OWmFPX1R1ZWd5UGpVSWFKdWRObFI4d3BfZUZDLVZfeTFObTZfbTFrelhoNDZaa2V0bUU4SFM3LXJnNVREMzJLU296dzh2cFNIRko3T3MwaXg2N1ByREl5c2RKX3p6TF9zZHVBYTE2QURWUnFLdHA3ZlpDcnVxTlprQzlrWWpDWURsQ1NqY3ZJdTNFWEhwSUF6ZzIzSVplVW5NVndMMG12TFlGY0tLYW83aUZBSFJFRlJacDdJNmMzVGNHM2RZRjk0MVU4?oc=5",
+      "published": "Tue, 22 Dec 2026 13:45:35 GMT",
+      "source": "Livemint"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "India can dream of Women's World Cup, says Bembem Devi - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWwzV0Y0RmRnUUdkM0h3Wm1hc1NBTnlmZFpnNFBuaFJPZmpWMVFjODFyNWs1RDNGLTZ3RUJXVmdoalBhX25pYW0yb0xSVGVoTU0xV0hrLVhtbno3RDFZVmlST2hVWTVhZzhtS0dUdXJ1d09qckhYWnVsZG01UjdmUDNPX1o5QzRMUUd0Q0hwTGtSMkdZNDhLWDBOcE9kQU9XcHBCbDRDWGFwSE3SAa4BQVVfeXFMTlNDN014ZFh5TkgwRmtsdUVMMHc0ZVFWUmFCMmVNRWtXTE1GaWhlU2p2Mi1QVkNRV3JKcndUcmlxZ19ySWRTemxIM0ZoMFdDVDhzNl93TU9RdTlqWDJUNU1uYTY3ZG9DUTNvSEcwcnJYbkY0TnlLSHY0MlJ2VS1KX3FfUE11VUU3aGl3T2FKRDhSZUF2dFY3dlpFTmpBWFVjNDk4Y1pNRm84M182Z2N3?oc=5",
-      "published": "Mon, 21 Dec 2026 09:04:07 GMT",
-      "source": "Rediff.com"
+      "title": "Ranjit Bajaj discusses how India can play in FIFA World Cup and why ISL is harmful for Indian football - Sportstar",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQU5Rd3o2bVduTU5KaWZnaDlyX1ZkbzAyMTF6bFNuRGFGek1YSEhmWmhHS3k3TVJ4TjUwdnBWN2xUNl83YkRFLVdfZmpsUXFiN2V3TVd1QzBEZENUdE5MNFJ1VVZXdl9raUVldW00RFpOTjloWE5nanByQUIxUUhTSEZjeHRDd1RhdkVONTdPNlJRSHkzN181VGJWVng4Z3lIaGJZMEVzSmUzY2ZqV0N3SE80Wm9OMWRIb21IRUYxTFdQX0haRnFadVBzWjIxMGY5U0lvZ2VqakZxTC1yTDE3REg3WUItTFRmLTdKbEM0SzNHYUl1N2dKRnFhdHhWSjFLY0HSAYgCQVVfeXFMTjZZLVpyYTBlbXlzc2xRcm5uQWVPdVdDdUlHR1ZtcjFiSllZWlZaNzNLdzRVMHVTZUw0WldvbXlCbENHX1hTdmxUUHhBLWdLMnhhNUczM2JTVzVCNVJ6bFhlZzAxQzFaSjlERmZZaWRNV3RkWHRrUjRvNkVjWHdvdkN5OUhTYjA1S3JVek5yR05PNW1ETVhMd0QwdFE5VHVYRzdPWmlEX29CZXJzV1gybkpMT0o5bmRxRWRSRFF3aUhFTmRacXI3MGxsQ1djZFNMMG5Hc0NPVlNKczlBZWd3LXE5YUdqV2VHajh2RWRUZ1lmUnVIWXVXY29YMTFyMjhqdXp6ZVJOcV83?oc=5",
+      "published": "Tue, 22 Dec 2026 05:38:00 GMT",
+      "source": "Sportstar"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "India Hit by Debt Crisis as Brazil Prepare FIFA Action Over Unpaid Kolkata Friendly - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KWW1XaVVYcDVmQlNMaWJRbGFwWnlIamhXR242WnVfaVU2VkFlMU16Y0ZKb1BRMjBYYjNr?oc=5",
-      "published": "Mon, 21 Dec 2026 15:49:00 GMT",
-      "source": "Howl.link"
-    },
-    {
-      "category": "football",
-      "lang": "en",
-      "title": "IWL: Rekha's late winner settles five-goal thriller as Nita FA beat BBFS Garhwal United FC - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1ZzMkZvdWk3TmVUaTV1ZmdzM0I3SU85dkdIX3IwRUhIQTE1NU50SENZeHdjeEFnUENLMkFlSkRvdVNzby15dEplQWN6dXVHb2JVN3BCV0VQN0NvdGdSbEF5NnRJSTQzdnMybGdYUV91RkV3b3JOVU9DeFVVS2d2eFJkaUFNdkFxVFZZdzlkWGZreFdqQy11OEFaNjFCd3BWN1JrQU10N2VmRkQ3VURMV1ZpLUs2cFR4dmF5WXFxUzJ0R0JvR0h6TGdLam9oNm1iQ3dHYkhsMS1vVHZUa2xHZg?oc=5",
-      "published": "Mon, 21 Dec 2026 17:03:00 GMT",
+      "title": "\"Both not new to administration\": IOA CEO Iyer on appointment of Praful Patel, RP Singh as AIFF, Hockey India presidents - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONWQzUFZDeTNHWEdyN1dXSGFGVXcwWE5oSWVLOTZrd3FaX053S1QzTVVmWF9lcFZ3ZVREZTdLeDlPR0k3TlhsdEFIdlhNT2xmYmJrSlN0a05SNjU5YWxzbnFxaDNYbHVtbEp2a1p6SG9OM20wbTZKZklPb2lZYXVzZWRaa2hGVjRRRmR3SG9UeXJmMUxiSUc1T1BRdHdVM3dmSTVVMmEzcmVkd0NJV2VzUlR0cHZDSDByMW5vQnAzVU9qS0hEMGN1UXgxdzNUM25ucXBOU3hEMjhXY1BBUjFZX0J3UTJPZEowZUZlcUJObldSZTVnOFZ2cTFiU0tsTFI2WXc?oc=5",
+      "published": "Tue, 22 Dec 2026 15:04:00 GMT",
       "source": "ANI News"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "Why is the All India Football Federation staring at Rs 51.8 cr debt - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQl9qVUtRNUpQOTd1TzctaHVPYXc3WGRLc0NxQW9WUXpUM1FLWEtLUEZTcUxsYkF3Z01BVHJnZkY4VGl3RnhBMlJaVlRjOGhScEFQUXpMdjBOYWpUT3J0aFVKb0M3VkM2LWpnc3N4cmJJdjZ0Tlo2VzZmUlFQUzc3dllfemp4WG95MEVkMDlpdEluazd5NHA3a1l4U2xrdXUyeGtwUFNWd9IBrgFBVV95cUxOaUpiWjJNeTBEYkFaZnZHZnFoR082YzhJVGJJbzVHb1lJSWRqc2VQTHhwUXdtcl92MWJfNnZBZ1VBTlJxaWIwejJBTlhuYmJ5S0JuSHowb2F0bk9vM0x5aFdya2llLWNic1ZKWjB3anFtaGRzTllQVDluM0xVc1VrOVZ0OHcteE5WemhaNTgtM3d4TmJlWDB5bGM3YTBIc0RvZnhhMkNaYVYtOW5nTkE?oc=5",
-      "published": "Mon, 21 Dec 2026 07:04:39 GMT",
-      "source": "The Financial Express"
+      "title": "Lenovo Launches PlayForward Initiative to Empower 5,000 Young Female Footballers Across India - The CSR Universe",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZlZnYUFPbkozMEthWkNNZVVqTjQ0dV9mbWlUQlBsVUNLM3hKQjhLNWFEZGk4N2lUbDZLUEp5Qk0xWWNBUllFdlBEYmRMNnpybnhWd1Etc2p1aDFJWG9ObXV4MGFGNlA5TzYtb1BKa0IyQU9KblJQSVRFOGNpazB4RUtYeXB0dkdVaGJwazhKWkJBRFBDUHpkMEhIdjlZbmE3UTZhZUpEUHplTi1xeEFlNVo4S2xiU1BfMTJ3b2hzdW5fcDlNY1V3bg?oc=5",
+      "published": "Tue, 22 Dec 2026 13:17:00 GMT",
+      "source": "The CSR Universe"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "Praful Patel returns as AIFF president amid ₹51.8 crore financial crisis - t2ONLINE",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1lfQVNtanpQQ180TzA3UUVnOFVZQWRNZjU1T3dYNEloSWNzZ2RIMkNLVzRYemtfRkdkMkF6SWhGYkpES2x1NmRCbXBBNlAtVGk5Ykx4S05PNGJhbzhGU0xsYWxOT1dLYWJJdWowYTI1RExvR3JoOVdBdEZIanltSGlhLU15bnF4WEloN3ZCOFdPcjhsVGw5c0FyVTZ1dllKSXo2eXIwbm9USzhPbVFWVnp1RURLNjg?oc=5",
-      "published": "Mon, 21 Dec 2026 15:13:00 GMT",
-      "source": "t2ONLINE"
+      "title": "Bengal proposes 10-year partnership to AIFF for development of national football teams - Tehelka",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1loZ0VOYTdYRjg5TU9scndHV1loQ0YyQTJrU3pYb0pOOC14V1FhUkxTb01WMUNDU04xYk5oU25COXQ3UFE2N0ZldDBQUjJHR0RfYkNNc0lrbXF1X0VOOGhjRnUxcEY3V3dwVFhRLTlMZDVndTZxMFZlSEtIWUU0Z3doMmNMcTlaZ19MNVZDZGZuVmNlenhIWkE4NGVkeWg5TWhuOFRFUERnT28?oc=5",
+      "published": "Tue, 22 Dec 2026 15:50:26 GMT",
+      "source": "Tehelka"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "Brazil threatens to take India to Fifa over unpaid friendly match fees - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzBjcmVIdUZfLThub004Wm13RmNnZGh1elV3cXFOQjRqLW03VVdJMWt5SHh6YzcyLWZTWUVtNU5UM2NZcVFBdUNaYjZpLTc1Sy1RNURhU0txYTVuSGNVYkNoazBJcHRTdzFhUTlvQTcxMV9ObW13OUNvZDlfTXYwY1p4ZHRlVFoyV2d4TVRPbmNYelczcUNsSkpwR3RJWUtLNTljNTc0dFQxcFdWcl85Y3RrQlh2Y1NlQXfSAcwBQVVfeXFMUDBwNGt5LU1DNm96Y1FrS0JGS0dENXZWZmpLN2dBVWFQM0huWDJyb09SdmxBaUQ3a2dXakV0NEZCVDRJRmswb1FVc0dYcm41NnNSZnBmV2tHVDh4UXl4UndVMmJZd01SUG56VHZBc011REx0OEk5S05PLXhKRUx0cHBkaGFZajBPVkRuWlFYSlREWnJXaUhQY0RrbWhNRkY2dnpMY3MwcmdKejlXRVJORi0tQkVES0pxejJtX3V2UFhOc1lZM211S09DVHIx?oc=5",
-      "published": "Mon, 21 Dec 2026 08:34:58 GMT",
-      "source": "Gulf News"
+      "title": "Where and how to watch EFL Trophy 2026-27 in India? - Khel Now",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yMzRhS1JCeGcwaktDUW5seC1rQ0ZOYXFqbGRoTEJxR0ZDS0c1eXNFV0p0bDFPMkhpaVlfT2VBWHF1WVZBY1haQ09VSWplQ0l2MFROZDVqYVd0Y3pBYzkyY1VUdGlTZGJrcXNrTlZlaDk3b1lnMjhj?oc=5",
+      "published": "Tue, 22 Dec 2026 15:29:00 GMT",
+      "source": "Khel Now"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "Player death - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NbUFrbkwwRXRUOE55NkhWcEdPSGxPM0oyRXo3Q1RBcnEwUzVsLTIxeW9IUkdaUUFjYlRMSzQtTGlIQlNXS0V5aGtaWkx0ZjRQWXY3RXJtbU5JVGRTN1JOU0lIdTRDZ0JGQ0JV0gFyQVVfeXFMT25WX0xxWXp3NVlVSFZyRU5Lc0RPT1Eyb3k2aTJ6WmdoWGNCLWNSck03TmFuaEpCdEw2OU9pZl9tX3JnckU3MTRJSjktbzVfaFJ3STgtcWVRcjVSZnh2S1pPX2UzbXYzcElHTWZxS2ExQ1hn?oc=5",
-      "published": "Mon, 21 Dec 2026 13:51:34 GMT",
-      "source": "The Hindu"
+      "title": "Maradona's doctor gets 10 years in jail, football great's children break down in tears - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUxrN3U2LTdkRDBuWHZqVGZVenJXdmswRUpNUXRpZTdwbUQ4bmxib3dHOHZxTWJvam43ZEJTMmxYOVByMFZ5dFpvYUNmVGxEa2xvOXRNUlJtb0Fsa08wQmc0YzRHdEotNTNzNDkxVFI5MS0yT3BPRG9scWhtSVZFYVNhMDc0RHVxVjVJS2lHcnBPV0RILXJkMkxOOW5NVkxfQ2MxQ2RsbXdaOEpSSWlTZjdqQ3QyZEI5NUlSRVV0M29ESzNfRHlwbUdR0gHPAUFVX3lxTE5BR0Njd2VtbE9kWVBfZy1jYkM2b2FGbHhQQ3FnNS1yZXlmRFhvS2dPcjBsOVV6THBHLTJheGtJSFNsRTZPVVMzMF93UjY5X3hkY05vSllfalczeTlFQ0VsdFRHakU4RDdSYkVFU00tUVJaUUFGWjFFcXdFLURFSmVOZkhULUIyNlZMc185MEJ2eVlwQjkwaHB6MU42ZER0VlBzLWN1ek5ScXNmcEg4blk5cGUyVk9CZHdOOV9Fd2lrSl9Gc0E4T2EyV25ENHhZcw?oc=5",
+      "published": "Tue, 22 Dec 2026 17:36:17 GMT",
+      "source": "India Today"
     },
     {
       "category": "football",
       "lang": "en",
-      "title": "‘India wants more’: Jack Downer aka Street Panna sees the future at Roundglass Football Academy - Revsportz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXYxNk4xNHNuY1NaLWRIRjB6M2xmN1NYZHNxaTFxQ2hWa1RDWHNLRmE2bDRWN0pGUTJiZWN4TEhBMlZ5VXV1elJuLTFuV3V6NzEtdW01N1B5Z3JpMUs4WTR0YVl3QTRLdUg4ZzZSZ3JsOTdUVUstYnloMVJnbFdnUDNsLWNfdkZIYXk3Wm9OTGc4WGJVdnphekh2eS1HMzcyemRuVlMtaFl1NHE1ajl3ZVhIOTPSAbwBQVVfeXFMTVZYRWg3c3dLdnJ6OE4tUkcwSWZHd3RyNHBHSk9aTUpuRGdfXzRfb2VWeVVtRjEzbUxGMVlOU1Rvdy1RaDJ1LTZxUzBnWXF1SDQyTjRkVnhWVHJHYXNGcFBvYlFMNnpPeVhhcG9rOFBrYmh2NTZSWUhwaTgtSTRNd3poM1Y2Qi1KbmNtczRhdEtaeko1bzdGNmdqOWlMNXRNS0FGaHhLSTFUZ2EyNTNlTkFjRm80MzQtNnNldzQ?oc=5",
-      "published": "Mon, 21 Dec 2026 13:20:09 GMT",
-      "source": "Revsportz"
+      "title": "Khelo India Youth Games 2026: Telangana Boys Win Football Bronze - Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNelpRU3AwaG1KTVVMYTBvV2YwVFpBcFhBeHMzVWg2MnZXTDJCQ2REWU1wNkRJdHRQSlhBVmI0UGZoRWtYM1M3NEx2TXVSUWpDVDlNUHhSbHFTc1pucGpsQkFPelpkZGw4UXVkQmhCdFp5X2JDbk52VDJBZGJ0Y2xpS3d3NjBELVkxMkhLSEs1VWxLMVlGd1dIWk5YbXpobk1saTlUN0dRX19XUUg0eXIw0gG0AUFVX3lxTE9MckYwTktOZ3h3eHZqdEQzS0hMeGY1R2U1N0k2ZGFRQmliSHRZcFJaSEFrMndwY2tqNm5fUmJvRDFranN5MmUteXZxMDNmUUR6MWVwbEg0YUs3UlJneVZTSF81V3BMcDdCSDlvYXBVNlpKY0Nibkt5VVNzRVUzcFhrNFhpNHJKMFdXTG9ZSS04cXhaUVZHa3RXaXZLRXgtOHlxR3JhYzJTYUh5U0xpWTF2SXNSQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 05:42:52 GMT",
+      "source": "Deccan Chronicle"
+    },
+    {
+      "category": "football",
+      "lang": "en",
+      "title": "Football’s first billionaire Cristiano Ronaldo still sails the $7M yacht he bought in 2020, yet it’s tiny - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQRTViSGRTemlvdmNpU0E4ZmlVaV9TbTlGMXJ5TDJfNnpEMXJ2c3lpZ2didXdhanhBdEVZWWtqaVZoOUxOOElCVU1KdWNYVEFWVGVEamVtZ3I0TVJCcEJwWWpwR05KaUduYXZjRnhGQThiTHN3ZW9fc09UMjJDb2tJZDEzUEtxNThiVTM1akZmSjk5VkE3dndWRDhKcWJOcl90cXdaSDZ1SHBNYzNaaWRURE9rSC03by01YllrNEVfM1ZmWU5UZl9OaWM3U1Rlc3JHLWhvR1hfRkV2WE94WlJHdTc5cWRrQnFwSVJyNnNjcTdjRkczZGVnaWF0S2JaeWtraGROUEMyMVJ1MXVId3ZuUmljbTVoS1ZvTGUxSjVmWHlyT2pUVFhtUUd6UHJBQlNPMUo1UXhBS3M5dXJpdm52aXk3dnpxNWtaM3gtYXE5bklTWjQxNG9udVhLc9IB4AJBVV95cUxOeHkwaVE1eFhOa19hME82bXFqeW9oOXAxWUYydm16Q2I0MTgyaHRxWlJ6VXF0VFExY0hYd1p3LTJOa2RPMmhYR2pnMl91bmxiVzdLZG9kNFBiemZFX0dBMEh6bXM0cjA3NG9BcWdzYUtvazBGQWJEX3pULUJydG03Q1pqd0w1d2V1S2hZbTdRa1ZqRXFITkt4NEVZazFkQTdzcDZEbXBXVDFXbWl5MzVFc2RWMDE2bGd6dFZzczBXNlhXZDNOQ0lMclRMaTFWY3ljd3d4QlMxZEJjbUJBYW13VDE5UlNIcnFHSE5LdXRhU0d1Nkw5dFJpX01jMF9lNC10aEhiaG9PQVpSQ1F5SGYtd0xGUWw0ZkRyeXdoTk1kRHYyTGlLaTkyV1p4VTRRWmZ0Y0hYaDZfbHlYd05lNWRMampHSGsyem1DVHRnWEJtcW82ZE9QS0hNZzV5aGlmbVJz?oc=5",
+      "published": "Tue, 22 Dec 2026 13:13:00 GMT",
+      "source": "The Times of India"
+    },
+    {
+      "category": "football",
+      "lang": "en",
+      "title": "AFC U17 Women's Asian Cup: India drawn with China, Korea and Chinese Taipei in Group A - The Bridge",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmVLNFo5cE1tZGEzcXhmb0VYamFsS0V2MnhhMnNieUxEU2xUQ2NBZ1Y5ak54bnFjT2YzN1lqSThxY2xNM2xuRHVVRFZZa0llbDJLR1hKaG9feWg1cXJxYVZwZzlkTEtJc1VPbWl0MGl6Rjc5bDMyU2xEdzdtNDZiX0N4UjLSAYoBQVVfeXFMT0tUUEFBeGVXVkUta2VpME9YdmZyZUxLaHNTZ2ZvZk9Ga3NFdHNpQWY0WWJkdV9ZZFV3MjZEQldydHl6aC1sb1FaNzdxMmd3VzVueTFHN1Boc2tYNW14aWh4SkstR3o1cHIwMGFJNlNBbVhuMVpBYnVNZkxFQUl4RjYtVkJIaktvYWZR?oc=5",
+      "published": "Tue, 22 Dec 2026 08:35:03 GMT",
+      "source": "The Bridge"
     }
   ]
 }
